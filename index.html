@@ -1,0 +1,672 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>E-FARM PRO | منصة رقمية لتدبير الضيعات الفلاحية</title>
+<meta name="description" content="اكتشف E-FARM PRO، منصة رقمية تساعد الفلاح على تنظيم الأراضي والمحاصيل والحيوانات والأمراض والأدوية والحسابات والتقارير من مكان واحد.">
+<meta name="theme-color" content="#0B4A45">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://efarm-site.vercel.app/">
+<meta name="robots" content="index,follow">
+<meta name="author" content="E-FARM PRO">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_MA">
+<meta property="og:site_name" content="E-FARM PRO">
+<meta property="og:url" content="https://efarm-site.vercel.app/">
+<meta property="og:title" content="E-FARM PRO | منصة رقمية لتدبير الضيعات الفلاحية">
+<meta property="og:description" content="من الأراضي والمحاصيل إلى الحيوانات والتغذية والصحة والحسابات، دبّر ضيعتك وتابع تفاصيلها من مكان واحد.">
+<meta property="og:image" content="https://efarm-site.vercel.app/img/shots/groups.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="E-FARM PRO | منصة رقمية لتدبير الضيعات الفلاحية">
+<meta name="twitter:description" content="كل ضيعتك في تطبيق واحد: الأراضي والمحاصيل، الحيوانات، الصحة، الحسابات، والتقارير.">
+<meta name="twitter:image" content="https://efarm-site.vercel.app/img/shots/groups.webp">
+
+<link rel="icon" href="img/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="img/apple-touch-icon-180.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="fonts/plex-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/plex-arabic-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "E-FARM PRO",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Android, iOS, Web",
+  "inLanguage": "ar",
+  "url": "https://efarm-site.vercel.app/",
+  "installUrl": "https://e-farmapro.vercel.app",
+  "description": "منصة رقمية لتدبير الضيعات الفلاحية: الأراضي والمحاصيل، الحيوانات والقطيع، الصحة والأدوية، الحسابات والتقارير.",
+  "offers": [
+    {"@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "MAD"},
+    {"@type": "Offer", "name": "Basic", "price": "199", "priceCurrency": "MAD"},
+    {"@type": "Offer", "name": "Pro", "price": "999", "priceCurrency": "MAD"},
+    {"@type": "Offer", "name": "Pro Max", "price": "2300", "priceCurrency": "MAD"}
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">تجاوز إلى المحتوى</a>
+
+<header class="nav" id="top">
+  <div class="nav__inner">
+    <a class="brand" href="#hero" aria-label="E-FARM PRO، الصفحة الرئيسية">
+      <img class="brand__mark" src="img/efarm-mark.svg" width="40" height="40" alt="" loading="eager">
+      <span class="brand__name">E-FARM PRO</span>
+    </a>
+    <nav class="nav__links" id="navLinks" aria-label="التنقل الرئيسي">
+      <a href="#hero">الرئيسية</a>
+      <a href="#overview">إدارة الضيعة</a>
+      <a href="#land">الأراضي والمحاصيل</a>
+      <a href="#animals">الحيوانات</a>
+      <a href="#features">المميزات</a>
+      <a href="#videos">الفيديوهات</a>
+      <a href="#plans">الاشتراكات</a>
+      <a href="#faq">الأسئلة الشائعة</a>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary btn--sm" href="https://e-farmapro.vercel.app/#/signin" data-cta="nav">ابدأ مجاناً</a>
+      <button class="nav__toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="فتح القائمة">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="hero">
+  <div class="hero__bg" aria-hidden="true"></div>
+  <div class="wrap hero__grid">
+    <div class="hero__text">
+      <p class="eyebrow">تطبيق عربي لتدبير الضيعة</p>
+      <h1>كل ضيعتك في تطبيق واحد.</h1>
+      <p class="lead">من الأراضي والمحاصيل إلى الحيوانات والتغذية والصحة والحسابات، دبّر ضيعتك وتابع تفاصيلها من مكان واحد مع E-FARM PRO.</p>
+      <div class="hero__cta">
+        <a class="btn btn--primary" href="https://e-farmapro.vercel.app/#/signin" data-cta="hero-primary">ابدأ مجاناً</a>
+        <a class="btn btn--ghost" href="#overview">اكتشف التطبيق</a>
+      </div>
+      <ul class="hero__trust">
+        <li>مجاني حتى 70 رأساً لكل نوع</li>
+        <li>بلا تأكيد بريد</li>
+        <li>يعمل على الهاتف بلا تثبيت من متجر</li>
+      </ul>
+    </div>
+
+    <div class="hero__visual">
+      <div class="scene">
+        <img class="scene__img" src="img/hero-farm.jpg" srcset="img/hero-farm-1000.jpg 1000w, img/hero-farm.jpg 1672w" sizes="(max-width: 900px) 100vw, 620px" width="1672" height="941" alt="ضيعة مغربية عند الغروب: قطيع أغنام يرعى في المرعى، فلاح بالجلابة من بعيد، وجبال الأطلس في الخلف" fetchpriority="high" decoding="async">
+        <span class="scene__tint" aria-hidden="true"></span>
+        <span class="scene__glow" aria-hidden="true"></span>
+      </div>
+
+      <div class="phone" id="heroPhone">
+        <div class="phone__screen">
+          <img class="phone__shot is-active" src="img/shots/groups.webp" width="390" height="844" alt="شاشة المجموعات في تطبيق E-FARM PRO: عدد الحيوانات المتوفرة والمجموعات" loading="eager">
+          <img class="phone__shot" src="img/shots/land.webp" width="390" height="844" alt="شاشة الأرض والمحاصيل: القطع والمساحة والمدخول والربح" loading="lazy">
+          <img class="phone__shot" src="img/shots/health.webp" width="390" height="844" alt="شاشة الأدوية والتحصينات: فترة سحب اللحم والحليب" loading="lazy">
+        </div>
+        <span class="phone__notch" aria-hidden="true"></span>
+      </div>
+      <p class="hero__caption">لقطات حقيقية من التطبيق على ضيعة اختبار.</p>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <ul class="stats" aria-label="أرقام من داخل التطبيق">
+      <li><b>49</b><span>شاشة في التطبيق</span></li>
+      <li><b>9</b><span>تقارير جاهزة للطباعة</span></li>
+      <li><b>7</b><span>أنواع حيوانات، ونوع حرّ</span></li>
+      <li><b>147</b><span>يوماً مدة حمل الخروف</span></li>
+      <li><b>8</b><span>ثوانٍ لإنشاء حساب</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section section--problems" id="problems">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">المشكلة والحل</p>
+      <h2>مشاكل الضيعة كثيرة، لكن تنظيمها أصبح أسهل.</h2>
+      <p class="sub">اختر مشكلة من القائمة، فيظهر لك الحل داخل التطبيق والشاشة التي تخصه.</p>
+    </div>
+    <div class="split">
+      <ul class="prob-list" id="probList" role="tablist" aria-label="مشاكل الضيعة">
+        <li><button type="button" role="tab" class="prob is-active" aria-selected="true" data-prob="0" id="prob-tab-0" aria-controls="probPanel">ضياع معلومات الأراضي والقطع</button></li>
+        <li><button type="button" role="tab" class="prob" aria-selected="false" data-prob="1" id="prob-tab-1" aria-controls="probPanel">نسيان العمليات الزراعية</button></li>
+        <li><button type="button" role="tab" class="prob" aria-selected="false" data-prob="2" id="prob-tab-2" aria-controls="probPanel">صعوبة تتبع المحاصيل</button></li>
+        <li><button type="button" role="tab" class="prob" aria-selected="false" data-prob="3" id="prob-tab-3" aria-controls="probPanel">فوضى الأمراض والعلاجات</button></li>
+        <li><button type="button" role="tab" class="prob" aria-selected="false" data-prob="4" id="prob-tab-4" aria-controls="probPanel">ضياع سجلات الحيوانات والولادات</button></li>
+        <li><button type="button" role="tab" class="prob" aria-selected="false" data-prob="5" id="prob-tab-5" aria-controls="probPanel">عدم ضبط الأعلاف والمخزون</button></li>
+        <li><button type="button" role="tab" class="prob" aria-selected="false" data-prob="6" id="prob-tab-6" aria-controls="probPanel">صعوبة معرفة المصاريف والمداخيل</button></li>
+        <li><button type="button" role="tab" class="prob" aria-selected="false" data-prob="7" id="prob-tab-7" aria-controls="probPanel">صعوبة إعداد التقارير</button></li>
+        <li><button type="button" role="tab" class="prob" aria-selected="false" data-prob="8" id="prob-tab-8" aria-controls="probPanel">تشتت المعلومات بين الدفاتر والملفات</button></li>
+      </ul>
+      <div class="prob-panel" id="probPanel" role="tabpanel" aria-labelledby="prob-tab-0" tabindex="0">
+        <h3 id="probTitle">ضياع معلومات الأراضي والقطع</h3>
+        <p id="probText">كل قطعة لها سجل في شاشة الأرض والمحاصيل: اسمها ومساحتها ونوع سقيها ومحصولها، مع المصروف والمدخول والربح محسوباً لكل قطعة. وتُرسم حدود القطعة على صور القمر الصناعي فتبقى معروفة عندك وعند العامل.</p>
+        <p class="prob-screen" id="probScreen">الشاشة: الأرض والمحاصيل · خريطة الضيعة</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="overview">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">إدارة الضيعة</p>
+      <h2>قطيعك وأراضيك وملفاتك، في مكان واحد.</h2>
+      <p class="sub">التطبيق يجمع ما كان مكتوباً في الدفاتر وفي ذاكرة من كان في الضيعة ذاك اليوم.</p>
+    </div>
+
+    <div class="cards3">
+      <article class="card">
+        <div class="card__shot"><img src="img/shots/groups.webp" width="390" height="844" alt="شاشة المجموعات: كل مجموعة نوع واحد، مع عدد الرؤوس والأمهات والحوامل" loading="lazy"></div>
+        <h3>المجموعات</h3>
+        <p>كل مجموعة نوع واحد، ويظهر فوقها عدد الرؤوس والأمهات والحوامل والفحول والحملان والتسمين. يمكن إخفاء أي خانة دون حذف أي رأس.</p>
+      </article>
+      <article class="card">
+        <div class="card__shot"><img src="img/shots/animal.webp" width="390" height="844" alt="بطاقة الرأس: الرقم والنوع والجنس والحالة والوزن والأم" loading="lazy"></div>
+        <h3>بطاقة الرأس</h3>
+        <p>لكل رأس بطاقة واحدة: الرقم ورقم ONSSA والنوع والجنس والأم والحالة، والوزن وآخر وزنة، وشجرة النسب، والأدوية، والإنتاج، والملاحظات، ورمز QR يفتح البطاقة نفسها.</p>
+      </article>
+      <article class="card">
+        <div class="card__shot"><img src="img/shots/bulk.webp" width="390" height="844" alt="شاشة الإدخال بالجملة: بالعدد أو لصق قائمة أو ملف، مع معاينة قبل الحفظ" loading="lazy"></div>
+        <h3>الإدخال بالجملة</h3>
+        <p>مئات الرؤوس في عملية واحدة: بالعدد، أو بلصق قائمة أرقام، أو بملف CSV. لا يُكتب شيء قبل أن ترى المعاينة، وبعد الحفظ يبقى زر «تراجع عن هذه الإضافة».</p>
+      </article>
+    </div>
+
+    <div class="split split--tight">
+      <div class="panel">
+        <h3>المهام والملاحظات وقوانين الضيعة</h3>
+        <ul class="ticks">
+          <li>المهام تُسند إلى عضو بتاريخ وأولوية وتكرار، وتظهر في القائمة أو في التقويم، وتُبيَّن المتأخرة والمنجزة.</li>
+          <li>الملاحظات ملاحظات مؤرخة تظهر في موعدها.</li>
+          <li>قوانين الضيعة يكتبها صاحب الضيعة ويقرأها كل الأعضاء.</li>
+          <li>الطبيب البيطري دور خاص: يسجّل الأدوية والتحصينات والجرعات، فيُحسب موعد الجرعة القادمة وفترة سحب الدواء.</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>العمل دون اتصال</h3>
+        <p>ما يُكتب في الضيعة بلا شبكة يُحفظ في الهاتف ويُرسل وحده عند عودة الاتصال، ويظهر في شاشة «بانتظار الإرسال»: الإنتاج وتصحيحه، الأوزان، الأحداث، الملاحظات، الأدوية والتحصينات.</p>
+        <p class="muted">وما يمسّ المال أو الناس (بيع، شراء، إنشاء رأس أو مجموعة، صلاحيات، إعدادات) يحتاج اتصالاً، لأنه يعطي رقماً أو يمسّ حساباً.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt" id="features">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">المميزات</p>
+      <h2>ما يوجد في التطبيق، شاشة بشاشة.</h2>
+      <p class="sub">هذه لائحة الوحدات كما هي في التطبيق الحيّ. كل بطاقة هنا تقابلها شاشة تعمل اليوم، وليست وعداً.</p>
+    </div>
+    <div class="feat-grid">
+      <article class="feat"><span class="feat__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="11" r="2"/><path d="M6.5 16.2c.6-1.6 1.5-2.3 2.5-2.3s1.9.7 2.5 2.3"/><path d="M15 10h3M15 13h3"/></svg></span><h3>الحيوانات والقطيع</h3><p>أرقام، أنواع، جنس، حالة، أم، أوزان، ونقل الرأس بين المجموعات مع تسجيل النقل في سجل التغييرات.</p></article>
+      <article class="feat"><span class="feat__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4l8 4-8 4-8-4 8-4z"/><path d="M4 12l8 4 8-4"/><path d="M4 16l8 4 8-4"/></svg></span><h3>الأراضي والمحاصيل</h3><p>القطع والمحاصيل والعمليات والحصاد، والمصروف والمدخول والربح لكل قطعة.</p></article>
+      <article class="feat"><span class="feat__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><h3>خريطة الضيعة</h3><p>رسم حدود كل قطعة بالإصبع على صور القمر الصناعي، فتبقى الحدود معروفة.</p></article>
+      <article class="feat"><span class="feat__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4l9 16H3l9-16z"/><path d="M12 10v4"/><circle cx="12" cy="17" r=".7"/></svg></span><h3>الأمراض والآفات</h3><p>إصابة المحصول، والعلاج المستعمل، وثمنه، والقطعة التي ظهرت فيها.</p></article>
+      <article class="feat"><span class="feat__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 8v8M8 12h8"/></svg></span><h3>الأدوية والتحصينات</h3><p>الدواء والجرعة ومن أعطاه، مع فترة سحب اللحم والحليب وموعد اللقاح القادم.</p></article>
+      <article class="feat"><span class="feat__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20.5S4.8 15.6 4.8 10.8A4.2 4.2 0 0112 8a4.2 4.2 0 017.2 2.8c0 4.8-7.2 9.7-7.2 9.7z"/></svg></span><h3>التزاوج والحمل والولادات</h3><p>التزاوج الطبيعي أو التلقيح، متابعة الحالة، الولادة المتوقعة، والمواليد بأرقام أمهاتهم.</p></article>
+      <article class="feat"><span class="feat__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v16M6 8h12"/><path d="M6 8l-3 6h6L6 8z"/><path d="M18 8l-3 6h6l-3-6z"/></svg></span><h3>الأوزان وجلسة الوزن</h3><p>جلسة وزن لمجموعة كاملة، وكل وزن يُحفظ لحظة كتابته. والوزن بمحيط الصدر لمن لا ميزان عنده.</p></article>
+      <article class="feat"><span class="feat__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20V8"/><path d="M12 8c0-2 1.6-3.6 3.6-3.6C15.6 6.4 14 8 12 8z"/><path d="M12 8C12 6 10.4 4.4 8.4 4.4 8.4 6.4 10 8 12 8z"/><path d="M12 13c0-2 1.6-3.6 3.6-3.6C15.6 11.4 14 13 12 13z"/><path d="M12 13c0-2-1.6-3.6-3.6-3.6C8.4 11.4 10 13 12 13z"/></svg></span><h3>الإطعام وتخطيط التغذية</h3><p>أنواع العلف وكمياتها ووحداتها، ويُنقص المسجَّل من المخزون، وتخطيط المادة الجافة لكل رأس.</p></article>
+      <article class="feat"><span class="feat__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3z"/><path d="M9 8h6M9 12h6"/></svg></span><h3>الحسابات</h3><p>المبيعات والمشتريات والكريدي والمصاريف والمخزون، بنقد أو بالكريدي مع المبلغ المتبقي.</p></article>
+      <article class="feat"><span class="feat__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V5M4 20h16"/><rect x="8" y="12" width="3" height="8" rx=".6"/><rect x="14" y="8" width="3" height="12" rx=".6"/></svg></span><h3>التقارير</h3><p>تسعة تقارير، وتقرير شامل للمقاييس، وتقرير شهري مكتوب، وربح الرأس. عرض وطباعة وتنزيل CSV وPDF.</p></article>
+      <article class="feat"><span class="feat__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><path d="M14 14h2v2h-2zM18 18h2v2h-2z"/></svg></span><h3>ملصقات QR</h3><p>ورقة ملصقات لمجموعة أو لكل الحيوانات المتوفرة، وملصق لرأس واحد من بطاقته.</p></article>
+      <article class="feat"><span class="feat__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.2-3 7.4-7 9-4-1.6-7-4.8-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span><h3>المساعد والتغييرات</h3><p>المساعد يفحص بيانات الضيعة بقواعد جاهزة ويُظهر ما يحتاج انتباهك، وسجل التغييرات يعرض كل تغيير بمن فعله.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="land">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">الأراضي والمحاصيل</p>
+      <h2>أرضك ومحاصيلك تحت تنظيمك.</h2>
+      <p class="sub">الزراعة ليست ملحقاً في E-FARM PRO: القطع والمحاصيل والعمليات والأمراض والمخزون الزراعي والتقويم، كلها شاشات قائمة في التطبيق.</p>
+    </div>
+
+    <div class="land">
+      <div class="land__tabs" role="tablist" aria-label="وظائف الأرض والمحاصيل">
+        <button class="ltab is-active" role="tab" aria-selected="true" data-land="0" id="ltab-0" aria-controls="landPanel" type="button">القطع والمحاصيل</button>
+        <button class="ltab" role="tab" aria-selected="false" data-land="1" id="ltab-1" aria-controls="landPanel" type="button">العمليات والحصاد</button>
+        <button class="ltab" role="tab" aria-selected="false" data-land="2" id="ltab-2" aria-controls="landPanel" type="button">الأمراض والآفات</button>
+        <button class="ltab" role="tab" aria-selected="false" data-land="3" id="ltab-3" aria-controls="landPanel" type="button">المخزون الزراعي</button>
+        <button class="ltab" role="tab" aria-selected="false" data-land="4" id="ltab-4" aria-controls="landPanel" type="button">التقويم الزراعي</button>
+      </div>
+      <div class="land__body" id="landPanel" role="tabpanel" aria-labelledby="ltab-0" tabindex="0">
+        <div class="land__text">
+          <h3 id="landTitle">القطع والمحاصيل</h3>
+          <p id="landText">كل قطعة سطر: اسمها، مساحتها، نوع سقيها (مسقية أو بور)، ومحصولها. وفوق القطع ملخّص الضيعة: عدد القطع، والمساحة الكلية، والمصروف، والمدخول، والربح.</p>
+          <ul class="ticks" id="landList">
+            <li>تسجيل المحصول المرتبط بكل قطعة.</li>
+            <li>متابعة العمليات الزراعية والحصاد.</li>
+            <li>حساب المصروف والمدخول والربح لكل قطعة.</li>
+          </ul>
+          <p class="muted" id="landNote">الشاشة: الأرض والمحاصيل.</p>
+        </div>
+        <figure class="land__shot" id="landShot">
+          <img src="img/shots/land.webp" width="390" height="844" alt="شاشة الأرض والمحاصيل في التطبيق: القطع والمساحة والمصروف والمدخول والربح" loading="lazy">
+          <figcaption>لقطة حقيقية من التطبيق على ضيعة اختبار.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--map" id="map">
+  <div class="wrap">
+    <div class="head head--light">
+      <p class="eyebrow">خريطة الضيعة</p>
+      <h2>شاهد ضيعتك من الأعلى، وتابع تفاصيلها من مكان واحد.</h2>
+      <p class="sub">في التطبيق ترسم حدود كل قطعة بإصبعك على صور القمر الصناعي، فتبقى الحدود محفوظة ويصبح لكل قطعة موقع على الخريطة.</p>
+    </div>
+
+    <div class="mapbox">
+      <div class="mapbox__stage">
+        <img class="mapbox__img" src="img/sat.jpg" width="1200" height="900" alt="صورة أقمار صناعية لضيعة فلاحية بأراضٍ مقسمة إلى قطع (Esri World Imagery)" loading="lazy">
+        <svg class="mapbox__svg" viewBox="0 0 1200 900" role="group" aria-label="قطع توضيحية على الخريطة">
+          <polygon class="plot" data-plot="0" tabindex="0" role="button" aria-label="القطعة 1: الزيتون، 5 هكتارات" points="30,40 300,22 322,158 44,178"/>
+          <polygon class="plot" data-plot="1" tabindex="0" role="button" aria-label="القطعة 2: الفصة، 2 هكتار" points="332,26 610,14 634,124 340,150"/>
+          <polygon class="plot" data-plot="2" tabindex="0" role="button" aria-label="القطعة 3: قمح صلب، 3 هكتارات" points="70,196 330,176 342,332 84,352"/>
+          <polygon class="plot" data-plot="3" tabindex="0" role="button" aria-label="القطعة 4: قطاني، 1.5 هكتار" points="404,300 700,282 720,420 412,438"/>
+        </svg>
+        <span class="mapbox__badge">بيانات توضيحية</span>
+        <div class="mapbox__legend">
+          <span class="dot dot--a"></span> قطعة مسقية
+          <span class="dot dot--b"></span> قطعة بور
+        </div>
+      </div>
+      <aside class="mapbox__panel" aria-live="polite">
+        <p class="mapbox__hint">اضغط على أي قطعة في الخريطة.</p>
+        <div id="plotInfo" class="plot-info">
+          <h3 id="plotName">القطعة 1 · الزيتون</h3>
+          <dl>
+            <div><dt>المساحة</dt><dd id="plotArea">5 هكتار</dd></div>
+            <div><dt>نوع السقي</dt><dd id="plotKind">بور</dd></div>
+            <div><dt>المحصول</dt><dd id="plotCrop">زيتون</dd></div>
+            <div><dt>آخر عملية</dt><dd id="plotOp">حرث، 12 نوفمبر</dd></div>
+          </dl>
+          <p class="muted" id="plotNote">معلومات القطعة كما تُسجَّل في التطبيق: الاسم والمساحة والمحصول والعمليات.</p>
+        </div>
+        <p class="disclaim">الصورة من صور الأقمار الصناعية نفسها المستعملة في التطبيق (Esri World Imagery). القطع والأرقام هنا توضيحية، ولا يوجد تتبع مباشر ولا صور حية، ولا تُعرض مساحات وهمية كأنها حقيقية.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="animals">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">الحيوانات والقطيع</p>
+      <h2>كل حيوان له معلوماته، وكل القطيع تحت المتابعة.</h2>
+      <p class="sub">سبعة أنواع جاهزة في التطبيق، ويمكن للفلاح أن يضيف نوعاً آخر بكتابة اسمه، لأن كل نوع قائمة خاصة يصنعها هو.</p>
+    </div>
+
+    <ul class="species" aria-label="أنواع الحيوانات في التطبيق">
+      <li>أبقار</li><li>عجول</li><li>أغنام</li><li>ماعز</li><li>دجاج</li><li>إبل</li><li>خيول</li>
+      <li class="species--free">+ نوع آخر تكتبه أنت</li>
+    </ul>
+
+    <figure class="photo-band">
+      <img src="img/herd-band.jpg" srcset="img/herd-band-1000.jpg 1000w, img/herd-band.jpg 2000w" sizes="(max-width: 900px) 100vw, 1080px" width="2000" height="857" alt="قطيع أغنام وأغنام صغيرة في حضيرة ضيعة، قرب شجرة زيتون وجدار حجري" loading="lazy" decoding="async">
+      <span class="photo-band__tag">صورة توضيحية</span>
+      <figcaption>القطيع هو قلب الضيعة: الرقم والنوع والأم والحالة، وكل ما يخصّ كل رأس.</figcaption>
+    </figure>
+
+    <div class="split">
+      <div class="panel">
+        <h3>ما تسجّله على كل رأس</h3>
+        <ul class="ticks">
+          <li>الرقم ورقم ONSSA، والنوع والجنس والأم والحالة.</li>
+          <li>الوزن وآخر وزنة والنمو، والوزن بمحيط الصدر عند غياب الميزان.</li>
+          <li>شجرة النسب: الأب والأم والأجداد.</li>
+          <li>الأدوية والتحصينات، والإنتاج، والعلف المصروف، والملاحظات والصور والوثائق.</li>
+          <li>رمز QR على البطاقة يفتح صفحة الرأس نفسها على الهاتف.</li>
+          <li>ربح الرأس، وملصق هذا الرأس، ونقله إلى مجموعة أخرى، وتسجيل نفوقه أو فقده.</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>الترقيم يتبع الأم</h3>
+        <p>مولود النعجة رقم 4 يصير 4.2 ثم 4.3، ويبقى الرقم نفسه في كل شاشة. والتوأم يأخذ أرقامه من أمه واحدة بعد الأخرى.</p>
+        <p>والأنواع التي لا تلد لا تُعرض لها شاشات الحمل، والحيوان التسمين لا يظهر له زر التلقيح حتى يُنقل إلى الفحول.</p>
+        <p class="muted">يمكن إخفاء أي خانة من خانات المجموعة دون حذف رأس ولا سجل.</p>
+      </div>
+    </div>
+
+    <div class="shots-row">
+      <figure class="shot-card"><img src="img/shots/group-sheep.webp" width="390" height="844" alt="مجموعة الأغنام: عدد الرؤوس والأمهات والحوامل والكباش" loading="lazy"><figcaption>المجموعة: عدّاداتها وأزرار تقرير العلف والولادات وتدبير التزاوج.</figcaption></figure>
+      <figure class="shot-card"><img src="img/shots/animal.webp" width="390" height="844" alt="بطاقة رأس: الرقم والنوع والجنس والحالة والوزن" loading="lazy"><figcaption>بطاقة الرأس: معلوماته، وأزرار تقرير العلف والولادات والملصق وربح الرأس.</figcaption></figure>
+      <figure class="shot-card"><img src="img/shots/assistant.webp" width="390" height="844" alt="شاشة المساعد: ما يحتاج انتباهك اليوم" loading="lazy"><figcaption>المساعد: ما يحتاج انتباهك اليوم، وما لا يحتمل التأجيل.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt" id="health">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">الصحة والأدوية</p>
+      <h2>تابع صحة ضيعتك ولا تترك المعلومات تضيع.</h2>
+      <p class="sub">صحة الحيوان وصحة المحصول في نفس التطبيق: دواء وجرعة وتحصين من جهة، وإصابة محصول وعلاج وثمنه من جهة أخرى.</p>
+    </div>
+    <div class="split split--wide">
+      <figure class="phone-shot">
+        <img src="img/shots/health.webp" width="390" height="844" alt="شاشة الأدوية والتحصينات: دواء داخل فترة السحب، وموعد اللقاح القادم" loading="lazy">
+        <figcaption>لقطة حقيقية من التطبيق: دواء داخل فترة السحب، والأيام الباقية، وموعد الجرعة القادمة.</figcaption>
+      </figure>
+      <div class="stack">
+        <div class="panel">
+          <h3>فترة سحب الدواء محسوبة</h3>
+          <p>عند تسجيل دواء يُحسب تاريخ انتهاء سحب اللحم وسحب الحليب، وتظهر الأيام الباقية. وكل ما دخل فترة السحب يظهر في «يحتاج انتباهك»، والتطبيق يمنع بيع الحليب أو اللحم قبل نهايتها.</p>
+        </div>
+        <div class="panel">
+          <h3>التحصين القادم لا يُنسى</h3>
+          <p>يُحسب موعد اللقاح القادم من تاريخ الجرعة، ويظهر في المساعد وفي التغييرات، مع تسجيل من أعطى الدواء.</p>
+        </div>
+        <div class="panel">
+          <h3>صحة المحصول</h3>
+          <p>الأمراض والآفات تُسجَّل على القطعة، مع العلاج المستعمل وثمنه، فيبقى معروفاً ما صُرف على كل إصابة ونتيجتها.</p>
+        </div>
+        <p class="disclaim">E-FARM PRO يساعدك على تنظيم المعلومات وتذكّر المواعيد. وهو ليس بديلاً عن الطبيب البيطري ولا عن الخبير الزراعي.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="dashboard">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">لوحة القيادة والتقارير</p>
+      <h2>افهم أرقام ضيعتك، واتخذ قراراتك بوضوح.</h2>
+      <p class="sub">التقارير تُبنى من السجلات التي كتبتها أنت، لا من تقدير. تسعة تقارير، وتقرير شامل للمقاييس، وتقرير شهري مكتوب.</p>
+    </div>
+
+    <div class="dash">
+      <div class="dash__charts">
+        <div class="chart-card">
+          <div class="chart-card__head">
+            <h3>المصاريف والمداخيل</h3>
+            <span class="demo-tag">بيانات توضيحية</span>
+          </div>
+          <svg viewBox="0 0 420 200" class="chart" role="img" aria-label="رسم أعمدة توضيحي للمصاريف والمداخيل على ستة أشهر">
+            <g stroke="#dfe6df" stroke-width="1">
+              <line x1="0" y1="40" x2="420" y2="40"/><line x1="0" y1="90" x2="420" y2="90"/>
+              <line x1="0" y1="140" x2="420" y2="140"/><line x1="0" y1="180" x2="420" y2="180"/>
+            </g>
+            <g class="bars">
+              <rect x="18" y="120" width="20" height="60" rx="4" fill="#9ec3a8"/><rect x="42" y="86" width="20" height="94" rx="4" fill="#0B4A45"/>
+              <rect x="88" y="132" width="20" height="48" rx="4" fill="#9ec3a8"/><rect x="112" y="70" width="20" height="110" rx="4" fill="#0B4A45"/>
+              <rect x="158" y="110" width="20" height="70" rx="4" fill="#9ec3a8"/><rect x="182" y="58" width="20" height="122" rx="4" fill="#0B4A45"/>
+              <rect x="228" y="126" width="20" height="54" rx="4" fill="#9ec3a8"/><rect x="252" y="74" width="20" height="106" rx="4" fill="#0B4A45"/>
+              <rect x="298" y="100" width="20" height="80" rx="4" fill="#9ec3a8"/><rect x="322" y="50" width="20" height="130" rx="4" fill="#0B4A45"/>
+              <rect x="368" y="118" width="20" height="62" rx="4" fill="#9ec3a8"/><rect x="392" y="66" width="20" height="114" rx="4" fill="#0B4A45"/>
+            </g>
+            <g fill="#6b7c74" font-size="11" text-anchor="middle">
+              <text x="40" y="196">يوليو</text><text x="110" y="196">غشت</text><text x="180" y="196">شتنبر</text>
+              <text x="250" y="196">أكتوبر</text><text x="320" y="196">نونبر</text><text x="390" y="196">دجنبر</text>
+            </g>
+          </svg>
+          <p class="chart-card__legend"><span class="lg lg--a"></span> مدخول <span class="lg lg--b"></span> مصروف</p>
+        </div>
+
+        <div class="chart-card">
+          <div class="chart-card__head">
+            <h3>القطيع والولادات</h3>
+            <span class="demo-tag">بيانات توضيحية</span>
+          </div>
+          <svg viewBox="0 0 420 200" class="chart" role="img" aria-label="رسم خطي توضيحي لتطور عدد الرؤوس والولادات">
+            <g stroke="#dfe6df" stroke-width="1">
+              <line x1="0" y1="40" x2="420" y2="40"/><line x1="0" y1="90" x2="420" y2="90"/>
+              <line x1="0" y1="140" x2="420" y2="140"/><line x1="0" y1="180" x2="420" y2="180"/>
+            </g>
+            <polyline class="line line--a" points="20,150 90,132 160,138 230,112 300,104 370,86" fill="none" stroke="#0B4A45" stroke-width="3.5" stroke-linecap="round"/>
+            <polyline class="line line--b" points="20,168 90,160 160,150 230,152 300,140 370,128" fill="none" stroke="#c08a52" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/>
+            <g fill="#6b7c74" font-size="11" text-anchor="middle">
+              <text x="40" y="196">يوليو</text><text x="110" y="196">غشت</text><text x="180" y="196">شتنبر</text>
+              <text x="250" y="196">أكتوبر</text><text x="320" y="196">نونبر</text><text x="390" y="196">دجنبر</text>
+            </g>
+          </svg>
+          <p class="chart-card__legend"><span class="lg lg--c"></span> الرؤوس المتوفرة <span class="lg lg--d"></span> الولادات</p>
+        </div>
+      </div>
+
+      <div class="dash__side">
+        <h3>تسعة تقارير، ولكل واحد مدة وتضييق</h3>
+        <ul class="reports">
+          <li>تقرير النشاط</li><li>الولادات</li><li>الصحة والتحصين</li><li>المخزون</li><li>الإنتاج</li>
+          <li>المصاريف والمدخول</li><li>العلف</li><li>الأرباح</li><li>التكاليف</li>
+        </ul>
+        <p>ولكل تقرير: عرض، وطباعة، وتنزيل CSV، وتنزيل PDF. ومعه تقرير شامل يعرض النفوق، والمواليد لكل أم، والنمو اليومي، والتحويل الغذائي، والحليب لكل رأس حلوب، مع المقارنة بالفترة السابقة.</p>
+        <figure class="shot-card shot-card--flat">
+          <img src="img/shots/reports.webp" width="390" height="844" alt="شاشة مركز التقارير: نوع التقرير والرؤوس المشمولة والمدة وأزرار العرض والطباعة والتنزيل" loading="lazy">
+          <figcaption>مركز التقارير في التطبيق.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt" id="day">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">الاستعمال اليومي</p>
+      <h2>من الصباح حتى المساء، ضيعتك معك.</h2>
+      <p class="sub">هكذا يدخل التطبيق في يوم عادي في الضيعة. اختر وقتاً من اليوم.</p>
+    </div>
+    <div class="day">
+      <div class="day__times" role="tablist" aria-label="أوقات اليوم">
+        <button class="dtime is-active" role="tab" aria-selected="true" data-day="0" type="button" id="dtab-0" aria-controls="dayPanel"><b>الصباح</b><span>تفقد القطيع</span></button>
+        <button class="dtime" role="tab" aria-selected="false" data-day="1" type="button" id="dtab-1" aria-controls="dayPanel"><b>بداية النهار</b><span>الأرض والمحاصيل</span></button>
+        <button class="dtime" role="tab" aria-selected="false" data-day="2" type="button" id="dtab-2" aria-controls="dayPanel"><b>منتصف النهار</b><span>تسجيل العمليات</span></button>
+        <button class="dtime" role="tab" aria-selected="false" data-day="3" type="button" id="dtab-3" aria-controls="dayPanel"><b>بعد الظهر</b><span>العلف والمخزون</span></button>
+        <button class="dtime" role="tab" aria-selected="false" data-day="4" type="button" id="dtab-4" aria-controls="dayPanel"><b>نهاية النهار</b><span>المال والعمليات</span></button>
+        <button class="dtime" role="tab" aria-selected="false" data-day="5" type="button" id="dtab-5" aria-controls="dayPanel"><b>المساء</b><span>الحصيلة والتقارير</span></button>
+      </div>
+      <div class="day__panel" id="dayPanel" role="tabpanel" aria-labelledby="dtab-0" tabindex="0">
+        <div class="day__text">
+          <h3 id="dayTitle">الصباح: تفقد القطيع</h3>
+          <p id="dayText">افتح المساعد أو التغييرات لترى ما يحتاج انتباهك اليوم: دواء داخل فترة السحب، لقاح مستحق، مخزون تحت الحد، وولادة قريبة. ثم افتح المجموعة وتفقد الرؤوس.</p>
+          <p class="muted" id="dayScreen">الشاشة: المساعد · المجموعات</p>
+        </div>
+        <figure class="day__shot">
+          <img id="dayImg" src="img/shots/assistant.webp" width="390" height="844" alt="شاشة المساعد: ما يحتاج انتباهك اليوم" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="videos">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">الفيديوهات</p>
+      <h2>شاهد التطبيق قبل أن تبدأ.</h2>
+      <p class="sub">فيديوهان قيد الإنتاج الآن: شرح حقيقي بتسجيل شاشة التطبيق، وإعلان قصصي بين فلاحين. المشغلان جاهزان، ويُركَّب الملف فور وصوله.</p>
+    </div>
+    <div class="videos">
+      <figure class="video video--wide">
+        <div class="video__frame">
+          <video id="demoVideo" class="video__el" poster="img/poster-demo.jpg" preload="none" playsinline data-src="">
+            متصفحك لا يدعم تشغيل الفيديو.
+          </video>
+          <div class="video__overlay" id="demoOverlay">
+            <span class="video__badge">قيد الإنتاج</span>
+            <p>فيديو الشرح: من الدخول إلى التقارير، بتسجيل حقيقي لشاشات التطبيق وتعليق صوتي عربي.</p>
+          </div>
+        </div>
+        <figcaption><b>اكتشف كيف يعمل E-FARM PRO خطوة بخطوة.</b> تسجيل شاشة حقيقي، من 90 إلى 150 ثانية، يمرّ على الدخول ولوحة القيادة والحيوانات والأرض والمحاصيل والصحة والحسابات والتقارير.</figcaption>
+      </figure>
+      <figure class="video video--tall">
+        <div class="video__frame">
+          <video id="adVideo" class="video__el" poster="img/poster-ad.jpg" preload="none" playsinline data-src="">
+            متصفحك لا يدعم تشغيل الفيديو.
+          </video>
+          <div class="video__overlay" id="adOverlay">
+            <span class="video__badge">قيد الإنتاج</span>
+            <p>الإعلان القصصي: حوار بين فلاحين في ضيعة مغربية، من 60 إلى 90 ثانية.</p>
+          </div>
+        </div>
+        <figcaption><b>إعلان قصصي بين فلاحين.</b> فلاح متعب من الدفاتر، وصديقه يريه التطبيق على هاتفه. صيغة عمودية للهاتف.</figcaption>
+      </figure>
+    </div>
+    <p class="disclaim">لم يُنتج أي فيديو بعد، ولا ندّعي أنه جاهز. عندما يصل الملفان يُركَّبان في نفس المشغلين دون تغيير في التصميم.</p>
+  </div>
+</section>
+
+<section class="section section--alt" id="plans">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">الاشتراكات</p>
+      <h2>باقات على قد الضيعة.</h2>
+      <p class="sub">تبدأ بالخطة المجانية بلا دفع. وكلما كبرت الضيعة، كبرت الخطة معها. هذه هي الأسعار والحدود كما تظهر في التطبيق اليوم.</p>
+    </div>
+
+    <div class="plans">
+      <article class="plan">
+        <header><h3>Free</h3><p class="plan__price">0 <span>درهم</span></p><p class="plan__note">بلا مقابل، بلا تجديد تلقائي</p></header>
+        <ul>
+          <li>70 رأساً لكل نوع</li><li>ضيعة واحدة</li><li>عامل واحد</li><li>تقرير واحد، وتنزيل تقرير واحد في السنة</li>
+        </ul>
+      </article>
+      <article class="plan">
+        <header><h3>Basic</h3><p class="plan__price">199 <span>درهم في السنة</span></p><p class="plan__note">≈ 17 درهماً في الشهر</p></header>
+        <ul>
+          <li>300 رأس لكل نوع</li><li>2 عمال</li><li>2 ضيعتان</li><li>3 تقارير</li>
+        </ul>
+      </article>
+      <article class="plan plan--featured">
+        <header><h3>Pro</h3><p class="plan__price">999 <span>درهم في السنة</span></p><p class="plan__note">≈ 83 درهماً في الشهر</p></header>
+        <ul>
+          <li>حيوانات بلا حدّ</li><li>4 عمال</li><li>3 ضيعات</li><li>تقارير بلا حدّ</li>
+          <li>40 سؤالاً للمساعد الذكي</li><li>30 صورة للمساعد</li><li>10 تقارير تحليل</li>
+        </ul>
+      </article>
+      <article class="plan">
+        <header><h3>Pro Max</h3><p class="plan__price">2300 <span>درهم في السنة</span></p><p class="plan__note">≈ 192 درهماً في الشهر</p></header>
+        <ul>
+          <li>كل شيء بلا حدّ</li><li>تقرير شهري مكتوب</li><li>مقارنة بمتوسط الضيعات</li>
+          <li>800 سؤال للمساعد</li><li>120 صورة للمساعد</li><li>40 تقرير تحليل</li><li>تنبيهات مسبقة</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="plans__foot">
+      <div class="plans__foot-text">
+        <p><b>الدفع الإلكتروني لم يُفتح بعد، ولا يُخصم أي مبلغ.</b> تستطيع إنشاء حساب واستعمال الخطة المجانية الآن، وتُرقّى لاحقاً من شاشة الخطط داخل التطبيق عندما يُفتح الدفع.</p>
+        <div class="plans__cta">
+          <a class="btn btn--primary" href="https://e-farmapro.vercel.app/#/signin" data-cta="plans">ابدأ مجاناً</a>
+          <a class="btn btn--ghost" href="https://e-farmapro.vercel.app/#/plan">شاهد الباقات في التطبيق</a>
+        </div>
+      </div>
+      <figure class="shot-card shot-card--wide">
+        <img src="img/shots/plan.webp" width="390" height="844" alt="شاشة الخطط في التطبيق: Pro Max وPro وBasic وFree مع أثمنتها وحدودها" loading="lazy">
+        <figcaption>شاشة الخطط في التطبيق، والأثمنة كما هي اليوم.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="security">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">الأمان والصلاحيات</p>
+      <h2>من يرى ماذا، ومن فعل ماذا.</h2>
+      <p class="sub">هذه خصائص موجودة في التطبيق اليوم، وليست وعوداً.</p>
+    </div>
+    <div class="cards3 cards3--sec">
+      <article class="card card--plain"><h3>كل ضيعة معزولة</h3><p>بيانات كل ضيعة منفصلة. عضو في ضيعة لا يرى ضيعة أخرى، ودورك يُحسب في كل ضيعة على حدة.</p></article>
+      <article class="card card--plain"><h3>صلاحيات لكل عضو</h3><p>صاحب الضيعة يمنح ويعدّل كل صلاحية واحدة واحدة. والدور (فلاح، عامل، طبيب بيطري) يقترح فقط. وآخر صلاحية إدارة لا تُسحب حتى تُمنح لغيره.</p></article>
+      <article class="card card--plain"><h3>سجل التغييرات</h3><p>كل إضافة أو تعديل أو حذف يُسجَّل باسم صاحبه ووقته، ويمكن تصحيحه أو إلغاؤه أو الرجوع عن النقل، وتنزيله CSV.</p></article>
+      <article class="card card--plain"><h3>رمز الفلاح السري</h3><p>من أربعة إلى ثمانية أرقام، يُطلب قبل حذف مجموعة فيها رؤوس، ويمكن إعادة المجموعة وحيواناتها بعد الحذف.</p></article>
+      <article class="card card--plain"><h3>النسخة الاحتياطية</h3><p>زر في الإعدادات ينزّل نسخة من الضيعة، مع تاريخ آخر نسخة أمامك.</p></article>
+      <article class="card card--plain"><h3>الدخول بالبصمة والحذف بيدك</h3><p>الدخول بالبصمة يُفعَّل بعد أول دخول بكلمة السر. وحذف الضيعة أو الحساب النهائي في «منطقة الخطر»، بكتابة اسم الضيعة أو البريد للتأكيد.</p></article>
+    </div>
+    <p class="disclaim">ما يُجمع هو ما تكتبه بنفسك، مع وقت الدخول والشاشات المفتوحة ونوع الجهاز لتشغيل التطبيق وقياس الأعطال، وهو مكتوب في سياسة الخصوصية داخل التطبيق. لا ندّعي شهادات حماية أو ضمانات غير مثبتة.</p>
+  </div>
+</section>
+
+<section class="section section--alt" id="faq">
+  <div class="wrap wrap--narrow">
+    <div class="head">
+      <p class="eyebrow">الأسئلة الشائعة</p>
+      <h2>أسئلة يطرحها الفلاح قبل أن يبدأ.</h2>
+    </div>
+    <div class="faq">
+      <details><summary>ما هو E-FARM PRO؟</summary><p>تطبيق عربي لتدبير الضيعة الفلاحية: الحيوانات والقطيع، الأراضي والمحاصيل، الصحة والأدوية، التغذية والمخزون، الحسابات، والتقارير. يفتح من متصفح الهاتف، ويمكن تثبيته على الشاشة الرئيسية.</p></details>
+      <details><summary>هل التطبيق مخصص لتربية الحيوانات فقط؟</summary><p>لا. الحيوانات جزء منه، وفيه شاشة مستقلة للأرض والمحاصيل: القطع والمساحات والمحاصيل والعمليات والحصاد، والأمراض والآفات، والمخزون الزراعي، والتقويم الزراعي، وخريطة الضيعة.</p></details>
+      <details><summary>هل يمكن تدبير الأراضي والمحاصيل؟</summary><p>نعم. تسجّل كل قطعة بمساحتها ونوع سقيها ومحصولها، وتتابع العمليات والحصاد، ويُحسب المصروف والمدخول والربح لكل قطعة، وتُرسم حدودها على صور القمر الصناعي.</p></details>
+      <details><summary>هل يمكن متابعة الأمراض والأدوية؟</summary><p>نعم. الأدوية والتحصينات تُسجَّل بالجرعة ومن أعطاها، ويُحسب موعد اللقاح القادم وفترة سحب اللحم والحليب، والتطبيق يمنع بيع الحليب أو اللحم قبل نهايتها. وأمراض المحاصيل تُسجَّل على القطعة مع العلاج وثمنه.</p></details>
+      <details><summary>هل يمكن عرض الضيعة من الأعلى؟</summary><p>نعم، في شاشة «خريطة الضيعة» ترسم حدود كل قطعة بإصبعك على صور القمر الصناعي. ليست تتبعاً مباشراً ولا صوراً حية، بل صور أقمار صناعية ثابتة تحدّد عليها حدودك.</p></details>
+      <details><summary>هل التطبيق مجاني؟</summary><p>الخطة المجانية بلا مقابل: 70 رأساً لكل نوع، وضيعة واحدة، وعامل واحد، وتقرير واحد، وتنزيل تقرير واحد في السنة. وهي كافية لضيعة صغيرة.</p></details>
+      <details><summary>ما الفرق بين النسخة المجانية والمدفوعة؟</summary><p>المدفوعة ترفع الحدود: Basic بـ199 درهماً في السنة (300 رأس لكل نوع، عاملان، ضيعتان، 3 تقارير)، وPro بـ999 (بلا حد للحيوانات والتقارير، 4 عمال، 3 ضيعات، والمساعد الذكي)، وPro Max بـ2300 (كل شيء بلا حد، وتقرير شهري مكتوب، ومقارنة بمتوسط الضيعات). والدفع الإلكتروني لم يُفتح بعد، ولا يُخصم أي مبلغ.</p></details>
+      <details><summary>هل يمكن استعمال التطبيق من الهاتف؟</summary><p>نعم، هو مصمم للهاتف أولاً. تفتحه من متصفح الهاتف، ويمكن تثبيته على الشاشة الرئيسية على أندرويد وآيفون وحتى على الحاسوب، فيفتح بأيقونته بلا شريط المتصفح.</p></details>
+      <details><summary>هل يمكن استخراج التقارير؟</summary><p>نعم. لكل تقرير عرض وطباعة وتنزيل CSV وتنزيل PDF، ومعه تقرير شامل للمقاييس وتقرير شهري مكتوب وربح الرأس. وعدد التنزيلات في السنة يتبع خطتك.</p></details>
+      <details><summary>هل يمكن إضافة مستخدمين آخرين؟</summary><p>نعم. من الإعدادات ثم الأعضاء ثم «إضافة عضو»: الاسم والبريد وكلمة السر (ثمانية أحرف) والدور، ثم تعدّل صلاحياته واحدة واحدة. وتُعطى كلمة السر للعامل مرة واحدة ليغيّرها بنفسه بعد الدخول.</p></details>
+      <details><summary>كيف أبدأ باستعمال التطبيق؟</summary><p>افتح الرابط، اضغط «أنشئ حساباً»، اكتب الاسم والبريد وكلمة السر، اختر البلد والجهة والمدينة، ووافق على الشروط. ثم أنشئ ضيعتك، وأضف مجموعة، وأضف أول رأس برقمه. ولقطيع كبير استعمل «إدخال رؤوس بالجملة». لا يُطلب تأكيد البريد، والحساب يُنشأ في ثوانٍ.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap cta-band__inner">
+    <div>
+      <h2>E-FARM PRO، كل ضيعتك في تطبيق واحد.</h2>
+      <p>نظّم أراضيك ومحاصيلك، تابع حيواناتك، وراقب تفاصيل ضيعتك من مكان واحد.</p>
+    </div>
+    <div class="cta-band__actions">
+      <a class="btn btn--solid" href="https://e-farmapro.vercel.app/#/signin" data-cta="band">ابدأ مجاناً الآن</a>
+      <a class="btn btn--outline" href="#plans">قارن الباقات</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div class="footer__brand">
+      <div class="brand brand--footer">
+        <img src="img/efarm-mark.svg" width="44" height="44" alt="" loading="lazy">
+        <span class="brand__name">E-FARM PRO</span>
+      </div>
+      <p>منصة رقمية لتدبير الضيعات الفلاحية: الأراضي والمحاصيل، الحيوانات والقطيع، الصحة والأدوية، التغذية والمخزون، الحسابات والتقارير، من مكان واحد.</p>
+    </div>
+    <nav class="footer__col" aria-label="أقسام الموقع">
+      <h3>الموقع</h3>
+      <a href="#overview">إدارة الضيعة</a>
+      <a href="#land">الأراضي والمحاصيل</a>
+      <a href="#map">خريطة الضيعة</a>
+      <a href="#animals">الحيوانات</a>
+      <a href="#features">المميزات</a>
+      <a href="#plans">الاشتراكات</a>
+    </nav>
+    <nav class="footer__col" aria-label="التطبيق والدعم">
+      <h3>التطبيق</h3>
+      <a href="https://e-farmapro.vercel.app" rel="noopener">افتح التطبيق</a>
+      <a href="https://e-farmapro.vercel.app/#/signin" rel="noopener">إنشاء حساب</a>
+      <a href="https://e-farmapro.vercel.app/#/install" rel="noopener">تثبيت التطبيق</a>
+      <a href="https://e-farmapro.vercel.app/#/feedback" rel="noopener">أبلغ عن مشكلة</a>
+    </nav>
+    <nav class="footer__col" aria-label="قانوني">
+      <h3>قانوني</h3>
+      <a href="privacy.html">الخصوصية</a>
+      <a href="terms.html">شروط الاستخدام</a>
+      <a href="#faq">الأسئلة الشائعة</a>
+    </nav>
+  </div>
+  <div class="wrap footer__bottom">
+    <p>© <span id="year">2026</span> E-FARM PRO. جميع الحقوق محفوظة.</p>
+    <p class="footer__note">لقطات الشاشات من التطبيق الحيّ على ضيعة اختبار. والأثمنة وحدود الخطط كما تظهر في التطبيق اليوم، وقد تتغير.</p>
+  </div>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>

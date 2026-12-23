@@ -1,0 +1,14 @@
+{
+  "name": "E-FARM PRO",
+  "short_name": "E-FARM PRO",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "https://e-farmapro.vercel.app",
+  "display": "standalone",
+  "background_color": "#FBF9F3",
+  "theme_color": "#0B4A45",
+  "icons": [
+    {"src": "img/favicon-32.png", "sizes": "32x32", "type": "image/png"},
+    {"src": "img/apple-touch-icon-180.png", "sizes": "180x180", "type": "image/png"}
+  ]
+}

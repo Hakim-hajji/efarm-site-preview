@@ -686,3 +686,14 @@ ul{margin:0;padding:0;list-style:none}
   .photo-band::after{background:linear-gradient(180deg,rgba(9,38,33,0) 40%,rgba(9,38,33,.88) 100%)}
   .photo-band figcaption{font-size:.82rem;line-height:1.5;padding:.7rem .85rem;text-shadow:0 1px 3px rgba(0,0,0,.55)}
 }
+
+/* install section */
+.steps{margin:.7rem 0 0;padding-inline-start:1.15rem;display:grid;gap:.45rem;color:var(--muted);font-size:.95rem}
+.steps li{line-height:1.7}
+.install__foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;margin-top:1.6rem}
+.install__foot .muted{max-width:60ch;margin:0}
+@media (max-width:430px){
+  .hero__cta{gap:.6rem}
+  .hero__cta .btn{flex:1 1 auto;justify-content:center}
+  .install__foot .btn{width:100%;justify-content:center}
+}

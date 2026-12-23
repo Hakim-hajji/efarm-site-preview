@@ -747,6 +747,21 @@ ul{margin:0;padding:0;list-style:none}
 .land__shot--solo figcaption{margin-top:.5rem;font-size:.85rem;color:var(--muted)}
 
 /* nav toggle: svg icon, no flex-stretch dependency */
-.nav__toggle{display:inline-flex;align-items:center;justify-content:center;padding:0;width:42px;height:38px}
+.nav__toggle{align-items:center;justify-content:center;padding:0;width:42px;height:38px}
 .nav__icon{display:block;width:18px;height:14px;color:var(--green-900);pointer-events:none}
 .nav__toggle[aria-expanded="true"] .nav__icon{color:var(--green-900)}
+
+
+/* keep the header on one row on wide screens */
+@media (min-width:900px){
+  .nav__toggle{display:none}
+  .nav__links{flex-wrap:nowrap;gap:0}
+  .nav__links a{padding:.45rem .52rem;font-size:.9rem}
+  .btn--sm{white-space:nowrap}
+}
+@media (min-width:900px) and (max-width:1180px){
+  .brand__name{display:none}
+  .nav__links a{padding:.45rem .34rem;font-size:.84rem}
+  .btn--sm{padding:.6rem .9rem;font-size:.9rem}
+  .nav__inner{gap:.6rem}
+}

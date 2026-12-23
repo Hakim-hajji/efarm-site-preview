@@ -31,134 +31,6 @@
     }, 4500);
   }
 
-  /* ---------- problems ---------- */
-  var problems = [
-    {
-      t: "ضياع معلومات الأراضي والقطع",
-      d: "كل قطعة لها سجل في شاشة الأرض والمحاصيل: اسمها ومساحتها ونوع سقيها ومحصولها، مع المصروف والمدخول والربح محسوباً لكل قطعة. وتُرسم حدود القطعة على صور القمر الصناعي فتبقى معروفة عندك وعند العامل.",
-      s: "الشاشة: الأرض والمحاصيل · خريطة الضيعة"
-    },
-    {
-      t: "نسيان العمليات الزراعية",
-      d: "التقويم الزراعي يسجّل مواعيد الحرث والسقي والرش والحصاد، وكل سطر فيه يُنشئ مهمة لعضو بتاريخ وأولوية، فتظهر في القائمة أو التقويم وتُبيَّن المتأخرة.",
-      s: "الشاشة: الأرض والمحاصيل ← التقويم الزراعي · المهام"
-    },
-    {
-      t: "صعوبة تتبع المحاصيل",
-      d: "المحصول يُربط بالقطعة، وتُسجَّل عليه العمليات والحصاد، ويُحسب الربح لكل قطعة من المصروف والمدخول المسجَّلين، لا من التقدير.",
-      s: "الشاشة: الأرض والمحاصيل"
-    },
-    {
-      t: "فوضى الأمراض والعلاجات",
-      d: "الدواء والجرعة ومن أعطاه، مع فترة سحب اللحم والحليب وموعد اللقاح القادم. وكل ما دخل فترة السحب يظهر في «يحتاج انتباهك»، والتطبيق يمنع بيع الحليب أو اللحم قبل نهايتها. وأمراض المحاصيل تُسجَّل على القطعة مع العلاج وثمنه.",
-      s: "الشاشة: الأدوية والتحصينات · الأمراض والآفات"
-    },
-    {
-      t: "ضياع سجلات الحيوانات والولادات",
-      d: "لكل رأس بطاقة واحدة، والترقيم يتبع الأم: مولود النعجة 4 يصير 4.2 ثم 4.3. والولادات تُسجَّل بالأم والمولود، والولادات المتوقعة تنبّه قبل الموعد وتخرج من اللائحة وحدها حين تُسجَّل الولادة.",
-      s: "الشاشة: بطاقة الرأس · الولادات · الولادات المتوقعة"
-    },
-    {
-      t: "عدم ضبط الأعلاف والمخزون",
-      d: "الإطعام يسجّل ما أكلته الضيعة بالكيلوغرام أو الطن أو الشكارة أو البالة، ويُنقص المسجَّل من المخزون. ولكل صنف حد أدنى وتنبيه عند الوصول إليه.",
-      s: "الشاشة: الإطعام · الحسابات ← المخزون"
-    },
-    {
-      t: "صعوبة معرفة المصاريف والمداخيل",
-      d: "خمس شاشات تحت الحسابات: المبيعات والمشتريات والكريدي والمصاريف والمخزون. وكل بيعة أو شراء له أداء: نقداً، أو بالكريدي مع المبلغ المتبقي وزر «تم الأداء».",
-      s: "الشاشة: الحسابات"
-    },
-    {
-      t: "صعوبة إعداد التقارير",
-      d: "تسعة تقارير، ولكل واحد مدة وتضييق بالمجموعة أو النوع أو الرأس، مع عرض وطباعة وتنزيل CSV وPDF. ومعه تقرير شامل للمقاييس وتقرير شهري مكتوب.",
-      s: "الشاشة: مركز التقارير"
-    },
-    {
-      t: "تشتت المعلومات بين الدفاتر والملفات",
-      d: "سجل واحد للضيعة: الرؤوس والأرض والصحة والتغذية والحسابات. وكل تسجيل يحمل تاريخه واسم من سجّله، ويظهر في سجل التغييرات حيث يمكن تصحيحه أو إلغاؤه.",
-      s: "الشاشة: سجل التغييرات · التغييرات"
-    }
-  ];
-  var probBtns = document.querySelectorAll(".prob");
-  var probTitle = document.getElementById("probTitle");
-  var probText = document.getElementById("probText");
-  var probScreen = document.getElementById("probScreen");
-  var probPanel = document.getElementById("probPanel");
-  function setProblem(n) {
-    probBtns.forEach(function (b) {
-      var on = b.dataset.prob === String(n);
-      b.classList.toggle("is-active", on);
-      b.setAttribute("aria-selected", on ? "true" : "false");
-    });
-    if (probPanel) probPanel.setAttribute("aria-labelledby", "prob-tab-" + n);
-    if (probTitle) probTitle.textContent = problems[n].t;
-    if (probText) probText.textContent = problems[n].d;
-    if (probScreen) probScreen.textContent = problems[n].s;
-  }
-  probBtns.forEach(function (b) {
-    b.addEventListener("click", function () { setProblem(b.dataset.prob); });
-  });
-
-  /* ---------- land tabs ---------- */
-  var landData = [
-    {
-      t: "القطع والمحاصيل",
-      d: "كل قطعة سطر: اسمها، مساحتها، نوع سقيها (مسقية أو بور)، ومحصولها. وفوق القطع ملخّص الضيعة: عدد القطع، والمساحة الكلية، والمصروف، والمدخول، والربح.",
-      l: ["تسجيل المحصول المرتبط بكل قطعة.", "متابعة العمليات الزراعية والحصاد.", "حساب المصروف والمدخول والربح لكل قطعة."],
-      n: "الشاشة: الأرض والمحاصيل."
-    },
-    {
-      t: "العمليات والحصاد",
-      d: "كل عملية على القطعة تُسجَّل بتاريخها ونوعها، والحصاد يُسجَّل بالكمية، فيُبنى من السجلات ربح القطعة بدل الحساب اليدوي في دفتر.",
-      l: ["تسجيل العمليات الزراعية لكل قطعة.", "تسجيل الحصاد وربطه بالمحصول.", "المصروف والمدخول والربح محسوبان من السجلات."],
-      n: "الشاشة: الأرض والمحاصيل ← القطعة."
-    },
-    {
-      t: "الأمراض والآفات",
-      d: "إصابة المحصول تُسجَّل على القطعة: ما ظهر فيها، والعلاج المستعمل، وثمنه، فتعرف كم كلّفتك كل إصابة ونتيجتها.",
-      l: ["تسجيل الحالة على القطعة.", "العلاج وثمنه.", "سجل يعود إليه عند تكرار الإصابة."],
-      n: "الشاشة: الأرض والمحاصيل ← الأمراض والآفات."
-    },
-    {
-      t: "المخزون الزراعي",
-      d: "البذور والأسمدة والمبيدات: ما دخل وما خرج، وحدّ أدنى لكل مادة، وتنبيه عند الوصول إليه.",
-      l: ["مادة جديدة بحدّها الأدنى.", "حركات الدخول والخروج.", "تنبيه عند النزول تحت الحد."],
-      n: "الشاشة: الأرض والمحاصيل ← المخزون الزراعي."
-    },
-    {
-      t: "التقويم الزراعي",
-      d: "مواعيد الحرث والسقي والرش والحصاد، وكل سطر فيه يُنشئ مهمة لعضو بتاريخ وأولوية وتكرار.",
-      l: ["مواعيد لكل قطعة.", "كل سطر يُنشئ مهمة.", "المهام المتأخرة تظهر في القائمة والتقويم."],
-      n: "الشاشة: الأرض والمحاصيل ← التقويم الزراعي."
-    }
-  ];
-  var landBtns = document.querySelectorAll(".ltab");
-  var landTitle = document.getElementById("landTitle");
-  var landText = document.getElementById("landText");
-  var landList = document.getElementById("landList");
-  var landNote = document.getElementById("landNote");
-  var landPanel = document.getElementById("landPanel");
-  function setLand(n) {
-    landBtns.forEach(function (b) {
-      var on = b.dataset.land === String(n);
-      b.classList.toggle("is-active", on);
-      b.setAttribute("aria-selected", on ? "true" : "false");
-    });
-    if (landPanel) landPanel.setAttribute("aria-labelledby", "ltab-" + n);
-    landTitle.textContent = landData[n].t;
-    landText.textContent = landData[n].d;
-    landNote.textContent = landData[n].n;
-    landList.innerHTML = "";
-    landData[n].l.forEach(function (item) {
-      var li = document.createElement("li");
-      li.textContent = item;
-      landList.appendChild(li);
-    });
-  }
-  landBtns.forEach(function (b) {
-    b.addEventListener("click", function () { setLand(b.dataset.land); });
-  });
-
   /* ---------- map plots ---------- */
   var plots = [
     { name: "القطعة 1 · الزيتون", area: "5 هكتارات", kind: "بور", crop: "زيتون", op: "حرث، 12 نوفمبر" },
@@ -196,38 +68,6 @@
         setPlot(el.dataset.plot);
       }
     });
-  });
-
-  /* ---------- day timeline ---------- */
-  var dayData = [
-    { t: "الصباح: تفقد القطيع", d: "افتح المساعد أو التغييرات لترى ما يحتاج انتباهك اليوم: دواء داخل فترة السحب، لقاح مستحق، مخزون تحت الحد، وولادة قريبة. ثم افتح المجموعة وتفقد الرؤوس.", s: "الشاشة: المساعد · المجموعات", img: "img/shots/assistant.webp", alt: "شاشة المساعد: ما يحتاج انتباهك اليوم" },
-    { t: "بداية النهار: الأراضي والمحاصيل", d: "افتح الأرض والمحاصيل لترى القطع ومحاصيلها، ومواعيد التقويم الزراعي لليوم: حرث أو سقي أو رش أو حصاد.", s: "الشاشة: الأرض والمحاصيل · التقويم الزراعي", img: "img/shots/land.webp", alt: "شاشة الأرض والمحاصيل: القطع والمحاصيل والربح" },
-    { t: "منتصف النهار: تسجيل العمليات", d: "سجّل ما تم في القطعة، أو أضف رؤوساً جديدة بالجملة إن وصلت دفعة: بالعدد أو بلصق قائمة أو بملف، مع معاينة قبل الحفظ.", s: "الشاشة: إدخال رؤوس بالجملة · بطاقة الرأس", img: "img/shots/bulk.webp", alt: "شاشة الإدخال بالجملة مع المعاينة قبل الحفظ" },
-    { t: "بعد الظهر: العلف والمخزون", d: "من الإطعام سجّل ما أُعطي للقطيع أو للمجموعة أو للرأس، فيُنقص من المخزون ويُحسب في تقرير العلف. وتخطيط التغذية يحسب المادة الجافة اليومية.", s: "الشاشة: الإطعام · تخطيط التغذية · المخزون", img: "img/shots/group-sheep.webp", alt: "مجموعة الأغنام: عدادات المجموعة وأزرار التقارير" },
-    { t: "نهاية النهار: المال والعمليات", d: "من الحسابات سجّل البيعة أو الشراء، نقداً أو بالكريدي، وسجّل المصروف إن كان اليوم فيه أجرة أو فاتورة.", s: "الشاشة: الحسابات: المبيعات والمشتريات والمصاريف", img: "img/shots/sales.webp", alt: "شاشة الحسابات: المبيعات والمدى والأداء" },
-    { t: "المساء: الحصيلة والتقارير", d: "افتح تقرير النشاط لترى حصيلة اليوم: ما سُجّل، وما بيع، وما نفق، وما بقي في المخزون. ويمكن تنزيل التقرير أو طباعته.", s: "الشاشة: مركز التقارير", img: "img/shots/reports.webp", alt: "شاشة مركز التقارير: نوع التقرير والمدة وأزرار العرض والتنزيل" }
-  ];
-  var dayBtns = document.querySelectorAll(".dtime");
-  var dayTitle = document.getElementById("dayTitle");
-  var dayText = document.getElementById("dayText");
-  var dayScreen = document.getElementById("dayScreen");
-  var dayImg = document.getElementById("dayImg");
-  var dayPanel = document.getElementById("dayPanel");
-  function setDay(n) {
-    dayBtns.forEach(function (b) {
-      var on = b.dataset.day === String(n);
-      b.classList.toggle("is-active", on);
-      b.setAttribute("aria-selected", on ? "true" : "false");
-    });
-    var d = dayData[n];
-    if (dayPanel) dayPanel.setAttribute("aria-labelledby", "dtab-" + n);
-    dayTitle.textContent = d.t;
-    dayText.textContent = d.d;
-    dayScreen.textContent = d.s;
-    if (dayImg) { dayImg.src = d.img; dayImg.alt = d.alt; }
-  }
-  dayBtns.forEach(function (b) {
-    b.addEventListener("click", function () { setDay(b.dataset.day); });
   });
 
   /* ---------- video placeholders ---------- */
@@ -331,4 +171,144 @@
     ioScene.observe(scene);
     window.addEventListener("scroll", onScroll, { passive: true });
   }
+})();
+
+/* ---------- inquiry form: the one place that really sends ---------- */
+(function () {
+  var form = document.getElementById("inquiryForm");
+  if (!form) return;
+  var status = document.getElementById("inquiryStatus");
+  var fallback = document.getElementById("inquiryFallback");
+  var copyBtn = document.getElementById("inquiryCopy");
+  var API = "https://e-farmapro.vercel.app/api/inquiry";
+  var LINK = /(https?:\/\/|www\.|\.com|t\.me)/i;
+  var EMAIL = /^[A-Za-z0-9._%+'-]+@[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}$/;
+
+  function say(t) { if (status) status.textContent = t; }
+  function val(n) { var f = form.elements[n]; return f ? String(f.value || "").trim() : ""; }
+
+  function asText() {
+    var l = ["الاسم: " + val("name"), "الهاتف: " + val("phone"), "البريد: " + val("email")];
+    if (val("farm_size")) l.push("حجم الضيعة: " + val("farm_size"));
+    if (val("region")) l.push("الجهة: " + val("region"));
+    return l.join("\n") + "\n\n" + val("message");
+  }
+
+  function failed(why) {
+    say(why + " رسالتك مازالت مكتوبة في الخانات فوق. جرّب مرة أخرى، أو أرسلها من داخل التطبيق، أو اكتب لنا على hakimhajji03@gmail.com.");
+    if (fallback) fallback.hidden = false;
+  }
+
+  function legacyCopy(text) {
+    var a = document.createElement("textarea");
+    a.value = text; a.setAttribute("readonly", "");
+    a.style.position = "fixed"; a.style.top = "-1000px";
+    document.body.appendChild(a); a.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    document.body.removeChild(a);
+    return ok;
+  }
+
+  if (copyBtn) {
+    copyBtn.addEventListener("click", function () {
+      var text = asText(), settled = false;
+      function finish(fn) { return function () { if (settled) return; settled = true; fn(); }; }
+      var done = finish(function () { say("نُسخ نص رسالتك. الصقه في شاشة «أبلغ عن مشكلة» داخل التطبيق."); });
+      var manual = finish(function () { say("تعذّر النسخ من المتصفح. اختر النص من الخانات وانسخه بيدك."); });
+      function second() { if (legacyCopy(text)) done(); else manual(); }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        setTimeout(function () { if (!settled) second(); }, 1200);
+        navigator.clipboard.writeText(text).then(done, second);
+      } else { second(); }
+    });
+  }
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var name = val("name"), phone = val("phone"), email = val("email"), message = val("message");
+    if (!name) { say("اكتب اسمك."); if (form.elements.name) form.elements.name.focus(); return; }
+    if (phone.replace(/\D/g, "").length < 8) { say("اكتب رقم هاتف صحيحاً (8 أرقام على الأقل)."); if (form.elements.phone) form.elements.phone.focus(); return; }
+    if (!EMAIL.test(email)) { say("اكتب بريداً إلكترونياً صحيحاً."); if (form.elements.email) form.elements.email.focus(); return; }
+    if (!message) { say("اكتب سؤالك."); if (form.elements.message) form.elements.message.focus(); return; }
+    if (LINK.test(name) || LINK.test(message)) { say("لا يمكن إضافة روابط."); return; }
+
+    var btn = form.querySelector('button[type="submit"]');
+    var label = btn ? btn.textContent : "";
+    if (btn) { btn.disabled = true; btn.textContent = "يتم الإرسال…"; }
+    if (fallback) fallback.hidden = true;
+    say("يتم الإرسال…");
+
+    var body = JSON.stringify({
+      name: name, phone: phone, email: email, message: message,
+      farm_size: val("farm_size"), region: val("region"), website: val("website")
+    });
+
+    var stop = null, timer = null;
+    if (window.AbortController) { stop = new AbortController(); timer = setTimeout(function () { stop.abort(); }, 20000); }
+
+    fetch(API, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      credentials: "omit",
+      body: body,
+      signal: stop ? stop.signal : undefined
+    }).then(function (r) {
+      if (timer) clearTimeout(timer);
+      if (r && (r.status === 204 || r.ok)) {
+        say("وصلنا طلبك، وسنتصل بك في أقرب وقت. شكراً.");
+        if (fallback) fallback.hidden = true;
+        form.reset();
+      } else if (r && r.status === 429) {
+        failed("وصلتنا رسائل كثيرة من نفس الاتصال في وقت قصير.");
+      } else {
+        failed("تعذّر الإرسال الآن.");
+      }
+    }).catch(function () {
+      if (timer) clearTimeout(timer);
+      failed("تعذّر الاتصال بالخادم.");
+    }).then(function () {
+      if (btn) { btn.disabled = false; btn.textContent = label; }
+    });
+  });
+})();
+
+/* ---------- contact form: copies the words, opens the app ---------- */
+(function () {
+  var form = document.getElementById("contactForm");
+  if (!form) return;
+  var status = document.getElementById("contactStatus");
+  function say(t) { if (status) status.textContent = t; }
+  function val(n) { var f = form.elements[n]; return f ? String(f.value || "").trim() : ""; }
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var name = val("name"), contact = val("contact"), message = val("message");
+    if (!name) { say("اكتب اسمك."); return; }
+    if (!contact) { say("اكتب بريدك أو رقم هاتفك."); return; }
+    if (!message) { say("اكتب رسالتك."); return; }
+    var text = "الاسم: " + name + "\nوسيلة الاتصال: " + contact + "\n\n" + message;
+    function open() {
+      window.open("https://e-farmapro.vercel.app/#/feedback", "_blank", "noopener");
+      say("نُسخ نص رسالتك وفُتحت شاشة «أبلغ عن مشكلة». الصقه هناك وأرسله.");
+    }
+    function manual() { say("تعذّر النسخ. اختر النص من الخانات وانسخه بيدك، ثم أرسله من «أبلغ عن مشكلة» داخل التطبيق."); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(open, function () {
+        var a = document.createElement("textarea");
+        a.value = text; a.style.position = "fixed"; a.style.top = "-1000px";
+        document.body.appendChild(a); a.select();
+        var ok = false; try { ok = document.execCommand("copy"); } catch (err) { ok = false; }
+        document.body.removeChild(a);
+        if (ok) open(); else manual();
+      });
+    } else {
+      var a = document.createElement("textarea");
+      a.value = text; a.style.position = "fixed"; a.style.top = "-1000px";
+      document.body.appendChild(a); a.select();
+      var ok = false; try { ok = document.execCommand("copy"); } catch (err) { ok = false; }
+      document.body.removeChild(a);
+      if (ok) open(); else manual();
+    }
+  });
 })();

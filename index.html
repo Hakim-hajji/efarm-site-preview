@@ -7,28 +7,28 @@
 <meta name="description" content="اكتشف E-FARM PRO، منصة رقمية تساعد الفلاح على تنظيم الأراضي والمحاصيل والحيوانات والأمراض والأدوية والحسابات والتقارير من مكان واحد.">
 <meta name="theme-color" content="#0B4A45">
 <meta name="color-scheme" content="light">
-<link rel="canonical" href="https://efarm-site.vercel.app/">
+<link rel="canonical" href="https://efarm-site-web.vercel.app/">
 <meta name="robots" content="noindex,nofollow">
 <meta name="author" content="E-FARM PRO">
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_MA">
 <meta property="og:site_name" content="E-FARM PRO">
-<meta property="og:url" content="https://efarm-site.vercel.app/">
+<meta property="og:url" content="https://efarm-site-web.vercel.app/">
 <meta property="og:title" content="E-FARM PRO | منصة رقمية لتدبير الضيعات الفلاحية">
 <meta property="og:description" content="من الأراضي والمحاصيل إلى الحيوانات والتغذية والصحة والحسابات، دبّر ضيعتك وتابع تفاصيلها من مكان واحد.">
-<meta property="og:image" content="https://efarm-site.vercel.app/img/shots/groups.webp">
+<meta property="og:image" content="https://efarm-site-web.vercel.app/img/shots/groups.webp">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="E-FARM PRO | منصة رقمية لتدبير الضيعات الفلاحية">
 <meta name="twitter:description" content="كل ضيعتك في تطبيق واحد: الأراضي والمحاصيل، الحيوانات، الصحة، الحسابات، والتقارير.">
-<meta name="twitter:image" content="https://efarm-site.vercel.app/img/shots/groups.webp">
+<meta name="twitter:image" content="https://efarm-site-web.vercel.app/img/shots/groups.webp">
 
 <link rel="icon" href="img/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="img/apple-touch-icon-180.png">
 <link rel="manifest" href="site.webmanifest">
 <link rel="preload" href="fonts/plex-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/plex-arabic-600.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=20261223b">
 
 <script type="application/ld+json">
 {
@@ -38,7 +38,7 @@
   "applicationCategory": "BusinessApplication",
   "operatingSystem": "Android, iOS, Web",
   "inLanguage": "ar",
-  "url": "https://efarm-site.vercel.app/",
+  "url": "https://efarm-site-web.vercel.app/",
   "installUrl": "https://e-farmapro.vercel.app",
   "description": "منصة رقمية لتدبير الضيعات الفلاحية: الأراضي والمحاصيل، الحيوانات والقطيع، الصحة والأدوية، الحسابات والتقارير.",
   "offers": [
@@ -70,9 +70,9 @@
       <a href="#faq">الأسئلة الشائعة</a>
     </nav>
     <div class="nav__actions">
-      <a class="btn btn--primary btn--sm" href="https://e-farmapro.vercel.app/#/signin" data-cta="nav">ابدأ مجاناً</a>
-      <button class="nav__toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="فتح القائمة">
-        <span></span><span></span><span></span>
+      <a class="btn btn--primary btn--sm" href="https://e-farmapro.vercel.app/#/signin" data-cta="nav" data-track="signup_click">ابدأ مجاناً</a>
+      <button class="nav__toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="فتح القائمة" title="فتح القائمة">
+        <svg class="nav__icon" width="18" height="14" viewBox="0 0 18 14" aria-hidden="true" focusable="false"><path d="M1 1h16M1 7h16M1 13h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       </button>
     </div>
   </div>
@@ -88,7 +88,7 @@
       <h1>كل ضيعتك في تطبيق واحد.</h1>
       <p class="lead">من الأراضي والمحاصيل إلى الحيوانات والتغذية والصحة والحسابات، دبّر ضيعتك وتابع تفاصيلها من مكان واحد مع E-FARM PRO.</p>
       <div class="hero__cta">
-        <a class="btn btn--primary" href="https://e-farmapro.vercel.app/#/signin" data-cta="hero-primary">ابدأ مجاناً</a>
+        <a class="btn btn--primary" href="https://e-farmapro.vercel.app/#/signin" data-cta="hero-primary" data-track="signup_click">ابدأ مجاناً</a>
         <a class="btn btn--ghost" href="#install" data-cta="hero-install">تحميل التطبيق</a>
         <a class="btn btn--ghost" href="#overview">اكتشف التطبيق</a>
       </div>
@@ -134,28 +134,47 @@
     <div class="head">
       <p class="eyebrow">المشكلة والحل</p>
       <h2>مشاكل الضيعة كثيرة، لكن تنظيمها أصبح أسهل.</h2>
-      <p class="sub">اختر مشكلة من القائمة، فيظهر لك الحل داخل التطبيق والشاشة التي تخصه.</p>
+      <p class="sub">اضغط على أي مشكلة، فيُفتح شرحها تحتها مباشرة مع الشاشة التي تخصها في التطبيق.</p>
     </div>
-    <div class="split">
-      <ul class="prob-list" id="probList" role="tablist" aria-label="مشاكل الضيعة">
-        <li><button type="button" role="tab" class="prob is-active" aria-selected="true" data-prob="0" id="prob-tab-0" aria-controls="probPanel">ضياع معلومات الأراضي والقطع</button></li>
-        <li><button type="button" role="tab" class="prob" aria-selected="false" data-prob="1" id="prob-tab-1" aria-controls="probPanel">نسيان العمليات الزراعية</button></li>
-        <li><button type="button" role="tab" class="prob" aria-selected="false" data-prob="2" id="prob-tab-2" aria-controls="probPanel">صعوبة تتبع المحاصيل</button></li>
-        <li><button type="button" role="tab" class="prob" aria-selected="false" data-prob="3" id="prob-tab-3" aria-controls="probPanel">فوضى الأمراض والعلاجات</button></li>
-        <li><button type="button" role="tab" class="prob" aria-selected="false" data-prob="4" id="prob-tab-4" aria-controls="probPanel">ضياع سجلات الحيوانات والولادات</button></li>
-        <li><button type="button" role="tab" class="prob" aria-selected="false" data-prob="5" id="prob-tab-5" aria-controls="probPanel">عدم ضبط الأعلاف والمخزون</button></li>
-        <li><button type="button" role="tab" class="prob" aria-selected="false" data-prob="6" id="prob-tab-6" aria-controls="probPanel">صعوبة معرفة المصاريف والمداخيل</button></li>
-        <li><button type="button" role="tab" class="prob" aria-selected="false" data-prob="7" id="prob-tab-7" aria-controls="probPanel">صعوبة إعداد التقارير</button></li>
-        <li><button type="button" role="tab" class="prob" aria-selected="false" data-prob="8" id="prob-tab-8" aria-controls="probPanel">تشتت المعلومات بين الدفاتر والملفات</button></li>
-      </ul>
-      <div class="prob-panel" id="probPanel" role="tabpanel" aria-labelledby="prob-tab-0" tabindex="0">
-        <h3 id="probTitle">ضياع معلومات الأراضي والقطع</h3>
-        <p id="probText">كل قطعة لها سجل في شاشة الأرض والمحاصيل: اسمها ومساحتها ونوع سقيها ومحصولها، مع المصروف والمدخول والربح محسوباً لكل قطعة. وتُرسم حدود القطعة على صور القمر الصناعي فتبقى معروفة عندك وعند العامل.</p>
-        <p class="prob-screen" id="probScreen">الشاشة: الأرض والمحاصيل · خريطة الضيعة</p>
-      </div>
+    <div class="acc" id="probList">
+      <details class="acc__item" open>
+        <summary class="acc__sum"><span class="acc__t">ضياع معلومات الأراضي والقطع</span><svg class="acc__chev" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <div class="acc__body"><p>كل قطعة لها سجل في شاشة الأرض والمحاصيل: اسمها ومساحتها ونوع سقيها ومحصولها، مع المصروف والمدخول والربح محسوباً لكل قطعة. وتُرسم حدود القطعة على صور القمر الصناعي فتبقى معروفة عندك وعند العامل.</p><p class="prob-screen">الشاشة: الأرض والمحاصيل · خريطة الضيعة</p></div>
+      </details>
+      <details class="acc__item">
+        <summary class="acc__sum"><span class="acc__t">نسيان العمليات الزراعية</span><svg class="acc__chev" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <div class="acc__body"><p>التقويم الزراعي يسجّل مواعيد الحرث والسقي والرش والحصاد، وكل سطر فيه يُنشئ مهمة لعضو بتاريخ وأولوية، فتظهر في القائمة أو التقويم وتُبيَّن المتأخرة.</p><p class="prob-screen">الشاشة: الأرض والمحاصيل ← التقويم الزراعي · المهام</p></div>
+      </details>
+      <details class="acc__item">
+        <summary class="acc__sum"><span class="acc__t">صعوبة تتبع المحاصيل</span><svg class="acc__chev" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <div class="acc__body"><p>المحصول يُربط بالقطعة، وتُسجَّل عليه العمليات والحصاد، ويُحسب الربح لكل قطعة من المصروف والمدخول المسجَّلين، لا من التقدير.</p><p class="prob-screen">الشاشة: الأرض والمحاصيل</p></div>
+      </details>
+      <details class="acc__item">
+        <summary class="acc__sum"><span class="acc__t">فوضى الأمراض والعلاجات</span><svg class="acc__chev" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <div class="acc__body"><p>الدواء والجرعة ومن أعطاه، مع فترة سحب اللحم والحليب وموعد اللقاح القادم. وكل ما دخل فترة السحب يظهر في «يحتاج انتباهك»، والتطبيق يمنع بيع الحليب أو اللحم قبل نهايتها. وأمراض المحاصيل تُسجَّل على القطعة مع العلاج وثمنه.</p><p class="prob-screen">الشاشة: الأدوية والتحصينات · الأمراض والآفات</p></div>
+      </details>
+      <details class="acc__item">
+        <summary class="acc__sum"><span class="acc__t">ضياع سجلات الحيوانات والولادات</span><svg class="acc__chev" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <div class="acc__body"><p>لكل رأس بطاقة واحدة، والترقيم يتبع الأم: مولود النعجة 4 يصير 4.2 ثم 4.3. والولادات تُسجَّل بالأم والمولود، والولادات المتوقعة تنبّه قبل الموعد وتخرج من اللائحة وحدها حين تُسجَّل الولادة.</p><p class="prob-screen">الشاشة: بطاقة الرأس · الولادات · الولادات المتوقعة</p></div>
+      </details>
+      <details class="acc__item">
+        <summary class="acc__sum"><span class="acc__t">عدم ضبط الأعلاف والمخزون</span><svg class="acc__chev" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <div class="acc__body"><p>الإطعام يسجّل ما أكلته الضيعة بالكيلوغرام أو الطن أو الشكارة أو البالة، ويُنقص المسجَّل من المخزون. ولكل صنف حد أدنى وتنبيه عند الوصول إليه.</p><p class="prob-screen">الشاشة: الإطعام · الحسابات ← المخزون</p></div>
+      </details>
+      <details class="acc__item">
+        <summary class="acc__sum"><span class="acc__t">صعوبة معرفة المصاريف والمداخيل</span><svg class="acc__chev" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <div class="acc__body"><p>خمس شاشات تحت الحسابات: المبيعات والمشتريات والكريدي والمصاريف والمخزون. وكل بيعة أو شراء له أداء: نقداً، أو بالكريدي مع المبلغ المتبقي وزر «تم الأداء».</p><p class="prob-screen">الشاشة: الحسابات</p></div>
+      </details>
+      <details class="acc__item">
+        <summary class="acc__sum"><span class="acc__t">صعوبة إعداد التقارير</span><svg class="acc__chev" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <div class="acc__body"><p>تسعة تقارير، ولكل واحد مدة وتضييق بالمجموعة أو النوع أو الرأس، مع عرض وطباعة وتنزيل CSV وPDF. ومعه تقرير شامل للمقاييس وتقرير شهري مكتوب.</p><p class="prob-screen">الشاشة: مركز التقارير</p></div>
+      </details>
+      <details class="acc__item">
+        <summary class="acc__sum"><span class="acc__t">تشتت المعلومات بين الدفاتر والملفات</span><svg class="acc__chev" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <div class="acc__body"><p>سجل واحد للضيعة: الرؤوس والأرض والصحة والتغذية والحسابات. وكل تسجيل يحمل تاريخه واسم من سجّله، ويظهر في سجل التغييرات حيث يمكن تصحيحه أو إلغاؤه.</p><p class="prob-screen">الشاشة: سجل التغييرات · التغييرات</p></div>
+      </details>
     </div>
-  </div>
-</section>
+  </section>
 
 <section class="section" id="overview">
   <div class="wrap">
@@ -272,33 +291,33 @@
       <p class="sub">الزراعة ليست ملحقاً في E-FARM PRO: القطع والمحاصيل والعمليات والأمراض والمخزون الزراعي والتقويم، كلها شاشات قائمة في التطبيق.</p>
     </div>
 
-    <div class="land">
-      <div class="land__tabs" role="tablist" aria-label="وظائف الأرض والمحاصيل">
-        <button class="ltab is-active" role="tab" aria-selected="true" data-land="0" id="ltab-0" aria-controls="landPanel" type="button">القطع والمحاصيل</button>
-        <button class="ltab" role="tab" aria-selected="false" data-land="1" id="ltab-1" aria-controls="landPanel" type="button">العمليات والحصاد</button>
-        <button class="ltab" role="tab" aria-selected="false" data-land="2" id="ltab-2" aria-controls="landPanel" type="button">الأمراض والآفات</button>
-        <button class="ltab" role="tab" aria-selected="false" data-land="3" id="ltab-3" aria-controls="landPanel" type="button">المخزون الزراعي</button>
-        <button class="ltab" role="tab" aria-selected="false" data-land="4" id="ltab-4" aria-controls="landPanel" type="button">التقويم الزراعي</button>
-      </div>
-      <div class="land__body" id="landPanel" role="tabpanel" aria-labelledby="ltab-0" tabindex="0">
-        <div class="land__text">
-          <h3 id="landTitle">القطع والمحاصيل</h3>
-          <p id="landText">كل قطعة سطر: اسمها، مساحتها، نوع سقيها (مسقية أو بور)، ومحصولها. وفوق القطع ملخّص الضيعة: عدد القطع، والمساحة الكلية، والمصروف، والمدخول، والربح.</p>
-          <ul class="ticks" id="landList">
-            <li>تسجيل المحصول المرتبط بكل قطعة.</li>
-            <li>متابعة العمليات الزراعية والحصاد.</li>
-            <li>حساب المصروف والمدخول والربح لكل قطعة.</li>
-          </ul>
-          <p class="muted" id="landNote">الشاشة: الأرض والمحاصيل.</p>
-        </div>
-        <figure class="land__shot" id="landShot">
-          <img src="img/shots/land.webp" width="390" height="844" alt="شاشة الأرض والمحاصيل في التطبيق: القطع والمساحة والمصروف والمدخول والربح" loading="lazy">
-          <figcaption>لقطة حقيقية من التطبيق على ضيعة اختبار.</figcaption>
-        </figure>
-      </div>
+    <div class="acc land__acc">
+      <details class="acc__item" open>
+        <summary class="acc__sum"><span class="acc__t">القطع والمحاصيل</span><svg class="acc__chev" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <div class="acc__body"><p>كل قطعة سطر: اسمها، مساحتها، نوع سقيها (مسقية أو بور)، ومحصولها. وفوق القطع ملخّص الضيعة: عدد القطع، والمساحة الكلية، والمصروف، والمدخول، والربح.</p><ul class="ticks"><li>تسجيل المحصول المرتبط بكل قطعة.</li><li>متابعة العمليات الزراعية والحصاد.</li><li>حساب المصروف والمدخول والربح لكل قطعة.</li></ul><p class="muted">الشاشة: الأرض والمحاصيل.</p></div>
+      </details>
+      <details class="acc__item">
+        <summary class="acc__sum"><span class="acc__t">العمليات والحصاد</span><svg class="acc__chev" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <div class="acc__body"><p>كل عملية على القطعة تُسجَّل بتاريخها ونوعها، والحصاد يُسجَّل بالكمية، فيُبنى من السجلات ربح القطعة بدل الحساب اليدوي في دفتر.</p><ul class="ticks"><li>تسجيل العمليات الزراعية لكل قطعة.</li><li>تسجيل الحصاد وربطه بالمحصول.</li><li>المصروف والمدخول والربح محسوبان من السجلات.</li></ul><p class="muted">الشاشة: الأرض والمحاصيل ← القطعة.</p></div>
+      </details>
+      <details class="acc__item">
+        <summary class="acc__sum"><span class="acc__t">الأمراض والآفات</span><svg class="acc__chev" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <div class="acc__body"><p>إصابة المحصول تُسجَّل على القطعة: ما ظهر فيها، والعلاج المستعمل، وثمنه، فتعرف كم كلّفتك كل إصابة ونتيجتها.</p><ul class="ticks"><li>تسجيل الحالة على القطعة.</li><li>العلاج وثمنه.</li><li>سجل يعود إليه عند تكرار الإصابة.</li></ul><p class="muted">الشاشة: الأرض والمحاصيل ← الأمراض والآفات.</p></div>
+      </details>
+      <details class="acc__item">
+        <summary class="acc__sum"><span class="acc__t">المخزون الزراعي</span><svg class="acc__chev" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <div class="acc__body"><p>البذور والأسمدة والمبيدات: ما دخل وما خرج، وحدّ أدنى لكل مادة، وتنبيه عند الوصول إليه.</p><ul class="ticks"><li>مادة جديدة بحدّها الأدنى.</li><li>حركات الدخول والخروج.</li><li>تنبيه عند النزول تحت الحد.</li></ul><p class="muted">الشاشة: الأرض والمحاصيل ← المخزون الزراعي.</p></div>
+      </details>
+      <details class="acc__item">
+        <summary class="acc__sum"><span class="acc__t">التقويم الزراعي</span><svg class="acc__chev" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <div class="acc__body"><p>مواعيد الحرث والسقي والرش والحصاد، وكل سطر فيه يُنشئ مهمة لعضو بتاريخ وأولوية وتكرار.</p><ul class="ticks"><li>مواعيد لكل قطعة.</li><li>كل سطر يُنشئ مهمة.</li><li>المهام المتأخرة تظهر في القائمة والتقويم.</li></ul><p class="muted">الشاشة: الأرض والمحاصيل ← التقويم الزراعي.</p></div>
+      </details>
     </div>
-  </div>
-</section>
+    <figure class="land__shot land__shot--solo">
+      <img src="img/shots/land.webp" width="390" height="844" alt="شاشة الأرض والمحاصيل في التطبيق: القطع والمساحة والمصروف والمدخول والربح" loading="lazy">
+      <figcaption>لقطة حقيقية من التطبيق على ضيعة اختبار.</figcaption>
+    </figure>
+  </section>
 
 <section class="section section--map" id="map">
   <div class="wrap">
@@ -497,30 +516,35 @@
     <div class="head">
       <p class="eyebrow">الاستعمال اليومي</p>
       <h2>من الصباح حتى المساء، ضيعتك معك.</h2>
-      <p class="sub">هكذا يدخل التطبيق في يوم عادي في الضيعة. اختر وقتاً من اليوم.</p>
+      <p class="sub">هكذا يدخل التطبيق في يوم عادي في الضيعة. اضغط على أي وقت، فيُفتح تحته مباشرة.</p>
     </div>
-    <div class="day">
-      <div class="day__times" role="tablist" aria-label="أوقات اليوم">
-        <button class="dtime is-active" role="tab" aria-selected="true" data-day="0" type="button" id="dtab-0" aria-controls="dayPanel"><b>الصباح</b><span>تفقد القطيع</span></button>
-        <button class="dtime" role="tab" aria-selected="false" data-day="1" type="button" id="dtab-1" aria-controls="dayPanel"><b>بداية النهار</b><span>الأرض والمحاصيل</span></button>
-        <button class="dtime" role="tab" aria-selected="false" data-day="2" type="button" id="dtab-2" aria-controls="dayPanel"><b>منتصف النهار</b><span>تسجيل العمليات</span></button>
-        <button class="dtime" role="tab" aria-selected="false" data-day="3" type="button" id="dtab-3" aria-controls="dayPanel"><b>بعد الظهر</b><span>العلف والمخزون</span></button>
-        <button class="dtime" role="tab" aria-selected="false" data-day="4" type="button" id="dtab-4" aria-controls="dayPanel"><b>نهاية النهار</b><span>المال والعمليات</span></button>
-        <button class="dtime" role="tab" aria-selected="false" data-day="5" type="button" id="dtab-5" aria-controls="dayPanel"><b>المساء</b><span>الحصيلة والتقارير</span></button>
-      </div>
-      <div class="day__panel" id="dayPanel" role="tabpanel" aria-labelledby="dtab-0" tabindex="0">
-        <div class="day__text">
-          <h3 id="dayTitle">الصباح: تفقد القطيع</h3>
-          <p id="dayText">افتح المساعد أو التغييرات لترى ما يحتاج انتباهك اليوم: دواء داخل فترة السحب، لقاح مستحق، مخزون تحت الحد، وولادة قريبة. ثم افتح المجموعة وتفقد الرؤوس.</p>
-          <p class="muted" id="dayScreen">الشاشة: المساعد · المجموعات</p>
-        </div>
-        <figure class="day__shot">
-          <img id="dayImg" src="img/shots/assistant.webp" width="390" height="844" alt="شاشة المساعد: ما يحتاج انتباهك اليوم" loading="lazy">
-        </figure>
-      </div>
+    <div class="acc day__acc">
+      <details class="acc__item" open>
+        <summary class="acc__sum"><span class="acc__t">الصباح: تفقد القطيع</span><svg class="acc__chev" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <div class="acc__body"><p>افتح المساعد أو التغييرات لترى ما يحتاج انتباهك اليوم: دواء داخل فترة السحب، لقاح مستحق، مخزون تحت الحد، وولادة قريبة. ثم افتح المجموعة وتفقد الرؤوس.</p><p class="muted">الشاشة: المساعد · المجموعات</p><figure class="acc__fig"><img src="img/shots/assistant.webp" width="390" height="844" alt="شاشة المساعد: ما يحتاج انتباهك اليوم" loading="lazy"></figure></div>
+      </details>
+      <details class="acc__item">
+        <summary class="acc__sum"><span class="acc__t">بداية النهار: الأراضي والمحاصيل</span><svg class="acc__chev" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <div class="acc__body"><p>افتح الأرض والمحاصيل لترى القطع ومحاصيلها، ومواعيد التقويم الزراعي لليوم: حرث أو سقي أو رش أو حصاد.</p><p class="muted">الشاشة: الأرض والمحاصيل · التقويم الزراعي</p><figure class="acc__fig"><img src="img/shots/land.webp" width="390" height="844" alt="شاشة الأرض والمحاصيل: القطع والمحاصيل والربح" loading="lazy"></figure></div>
+      </details>
+      <details class="acc__item">
+        <summary class="acc__sum"><span class="acc__t">منتصف النهار: تسجيل العمليات</span><svg class="acc__chev" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <div class="acc__body"><p>سجّل ما تم في القطعة، أو أضف رؤوساً جديدة بالجملة إن وصلت دفعة: بالعدد أو بلصق قائمة أو بملف، مع معاينة قبل الحفظ.</p><p class="muted">الشاشة: إدخال رؤوس بالجملة · بطاقة الرأس</p><figure class="acc__fig"><img src="img/shots/bulk.webp" width="390" height="844" alt="شاشة الإدخال بالجملة مع المعاينة قبل الحفظ" loading="lazy"></figure></div>
+      </details>
+      <details class="acc__item">
+        <summary class="acc__sum"><span class="acc__t">بعد الظهر: العلف والمخزون</span><svg class="acc__chev" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <div class="acc__body"><p>من الإطعام سجّل ما أُعطي للقطيع أو للمجموعة أو للرأس، فيُنقص من المخزون ويُحسب في تقرير العلف. وتخطيط التغذية يحسب المادة الجافة اليومية.</p><p class="muted">الشاشة: الإطعام · تخطيط التغذية · المخزون</p><figure class="acc__fig"><img src="img/shots/group-sheep.webp" width="390" height="844" alt="مجموعة الأغنام: عدادات المجموعة وأزرار التقارير" loading="lazy"></figure></div>
+      </details>
+      <details class="acc__item">
+        <summary class="acc__sum"><span class="acc__t">نهاية النهار: المال والعمليات</span><svg class="acc__chev" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <div class="acc__body"><p>من الحسابات سجّل البيعة أو الشراء، نقداً أو بالكريدي، وسجّل المصروف إن كان اليوم فيه أجرة أو فاتورة.</p><p class="muted">الشاشة: الحسابات: المبيعات والمشتريات والمصاريف</p><figure class="acc__fig"><img src="img/shots/sales.webp" width="390" height="844" alt="شاشة الحسابات: المبيعات والمدى والأداء" loading="lazy"></figure></div>
+      </details>
+      <details class="acc__item">
+        <summary class="acc__sum"><span class="acc__t">المساء: الحصيلة والتقارير</span><svg class="acc__chev" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <div class="acc__body"><p>افتح تقرير النشاط لترى حصيلة اليوم: ما سُجّل، وما بيع، وما نفق، وما بقي في المخزون. ويمكن تنزيل التقرير أو طباعته.</p><p class="muted">الشاشة: مركز التقارير</p><figure class="acc__fig"><img src="img/shots/reports.webp" width="390" height="844" alt="شاشة مركز التقارير: نوع التقرير والمدة وأزرار العرض والتنزيل" loading="lazy"></figure></div>
+      </details>
     </div>
-  </div>
-</section>
+  </section>
 
 <section class="section" id="install">
   <div class="wrap">
@@ -559,7 +583,7 @@
 
     <div class="install__foot">
       <p class="muted">بعد التثبيت يفتح التطبيق في نافذة خاصة به، ويبقى حسابك ومعطياتك كما هي. التثبيت لا يستهلك ذاكرة كبيرة لأنه لا ينزّل التطبيق كاملاً.</p>
-      <a class="btn btn--primary" href="https://e-farmapro.vercel.app/#/install" data-cta="install-app">صفحة التثبيت داخل التطبيق</a>
+      <a class="btn btn--primary" href="https://e-farmapro.vercel.app/#/install" data-cta="install-app" data-track="install_click">صفحة التثبيت داخل التطبيق</a>
     </div>
   </div>
 </section>
@@ -605,7 +629,7 @@
       <div class="plans__foot-text">
         <p><b>الدفع الإلكتروني لم يُفتح بعد، ولا يُخصم أي مبلغ.</b> تستطيع إنشاء حساب واستعمال الخطة المجانية الآن، وتُرقّى لاحقاً من شاشة الخطط داخل التطبيق عندما يُفتح الدفع.</p>
         <div class="plans__cta">
-          <a class="btn btn--primary" href="https://e-farmapro.vercel.app/#/signin" data-cta="plans">ابدأ مجاناً</a>
+          <a class="btn btn--primary" href="https://e-farmapro.vercel.app/#/signin" data-cta="plans" data-track="signup_click">ابدأ مجاناً</a>
           <a class="btn btn--ghost" href="https://e-farmapro.vercel.app/#/plan">شاهد الباقات في التطبيق</a>
         </div>
       </div>
@@ -633,6 +657,86 @@
       <article class="card card--plain"><h3>الدخول بالبصمة والحذف بيدك</h3><p>الدخول بالبصمة يُفعَّل بعد أول دخول بكلمة السر. وحذف الضيعة أو الحساب النهائي في «منطقة الخطر»، بكتابة اسم الضيعة أو البريد للتأكيد.</p></article>
     </div>
     <p class="disclaim">ما يُجمع هو ما تكتبه بنفسك، مع وقت الدخول والشاشات المفتوحة ونوع الجهاز لتشغيل التطبيق وقياس الأعطال، وهو مكتوب في سياسة الخصوصية داخل التطبيق. لا ندّعي شهادات حماية أو ضمانات غير مثبتة.</p>
+  </div>
+</section>
+
+<section class="section contact" id="contact">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">التواصل والدعم</p>
+      <h2>عندك سؤال قبل أن تبدأ؟ اكتبه إلينا.</h2>
+      <p class="sub">نقرأ كل رسالة، ونتصل بك على الرقم أو البريد الذي تكتبه. لا نستعمل رقمك لغير هذا الغرض.</p>
+    </div>
+
+    <div class="contact__grid">
+      <form class="cform" id="inquiryForm" novalidate>
+        <h3>أرسل استفسارك</h3>
+        <div class="cform__row">
+          <div class="field">
+            <label for="iq-name">الاسم</label>
+            <input id="iq-name" name="name" type="text" autocomplete="name" maxlength="80" required>
+          </div>
+          <div class="field">
+            <label for="iq-phone">الهاتف</label>
+            <input id="iq-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="30" placeholder="06 12 34 56 78" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="iq-email">البريد الإلكتروني</label>
+          <input id="iq-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="name@example.com" required>
+        </div>
+        <div class="field">
+          <label for="iq-msg">سؤالك</label>
+          <textarea id="iq-msg" name="message" rows="4" maxlength="1000" required></textarea>
+        </div>
+        <div class="cform__row">
+          <div class="field">
+            <label for="iq-size">حجم الضيعة <span class="opt">اختياري</span></label>
+            <input id="iq-size" name="farm_size" type="text" maxlength="40" placeholder="مثال: 40 رأساً">
+          </div>
+          <div class="field">
+            <label for="iq-region">الجهة <span class="opt">اختياري</span></label>
+            <input id="iq-region" name="region" type="text" maxlength="40" placeholder="مثال: الشرق">
+          </div>
+        </div>
+        <div class="hp" aria-hidden="true">
+          <label for="iq-web">الموقع</label>
+          <input id="iq-web" name="website" type="text" tabindex="-1" autocomplete="off">
+        </div>
+        <button class="btn btn--primary cform__send" type="submit">أرسل</button>
+        <p class="form-status" id="inquiryStatus" role="status" aria-live="polite"></p>
+        <div class="form-fallback" id="inquiryFallback" hidden>
+          <p>رسالتك مازالت مكتوبة في الخانات فوق، ما ضاعتش.</p>
+          <p class="cta">
+            <button class="btn btn--ghost" type="button" id="inquiryCopy">انسخ رسالتك</button>
+            <a class="btn btn--ghost" href="https://e-farmapro.vercel.app/#/feedback" target="_blank" rel="noopener">أرسلها من داخل التطبيق</a>
+            <a class="btn btn--ghost" href="mailto:hakimhajji03@gmail.com">اكتب لنا على البريد</a>
+          </p>
+        </div>
+      </form>
+
+      <aside class="contact__side">
+        <h3>أو من داخل التطبيق</h3>
+        <p>إن كان لك حساب في التطبيق، أرسل رسالتك من القائمة ثم «أبلغ عن مشكلة». تُحفظ برقم مرجعي وتظهر بحالتها في الشاشة نفسها.</p>
+        <form class="cform cform--mini" id="contactForm" novalidate>
+          <div class="field">
+            <label for="cf-name">الاسم</label>
+            <input id="cf-name" name="name" type="text" autocomplete="name" maxlength="80" required>
+          </div>
+          <div class="field">
+            <label for="cf-contact">البريد أو الهاتف</label>
+            <input id="cf-contact" name="contact" type="text" maxlength="120" required>
+          </div>
+          <div class="field">
+            <label for="cf-msg">الرسالة</label>
+            <textarea id="cf-msg" name="message" rows="3" maxlength="1000" required></textarea>
+          </div>
+          <button class="btn btn--ghost cform__send" type="submit">انسخ الرسالة وافتح التطبيق</button>
+          <p class="form-status" id="contactStatus" role="status" aria-live="polite"></p>
+          <p class="fine">يُنسخ نص رسالتك، ثم تُفتح شاشة «أبلغ عن مشكلة» داخل التطبيق لتلصقها وترسلها. لا يُرسل شيء من هذه الخانة إلى أي جهة.</p>
+        </form>
+      </aside>
+    </div>
   </div>
 </section>
 
@@ -665,7 +769,7 @@
       <p>نظّم أراضيك ومحاصيلك، تابع حيواناتك، وراقب تفاصيل ضيعتك من مكان واحد.</p>
     </div>
     <div class="cta-band__actions">
-      <a class="btn btn--solid" href="https://e-farmapro.vercel.app/#/signin" data-cta="band">ابدأ مجاناً الآن</a>
+      <a class="btn btn--solid" href="https://e-farmapro.vercel.app/#/signin" data-cta="band" data-track="signup_click">ابدأ مجاناً الآن</a>
       <a class="btn btn--outline" href="#plans">قارن الباقات</a>
     </div>
   </div>
@@ -697,6 +801,7 @@
       <a href="https://e-farmapro.vercel.app/#/signin" rel="noopener">إنشاء حساب</a>
       <a href="https://e-farmapro.vercel.app/#/install" rel="noopener">تثبيت التطبيق</a>
       <a href="https://e-farmapro.vercel.app/#/feedback" rel="noopener">أبلغ عن مشكلة</a>
+      <a href="#contact">التواصل والدعم</a>
     </nav>
     <nav class="footer__col" aria-label="قانوني">
       <h3>قانوني</h3>
@@ -711,6 +816,7 @@
   </div>
 </footer>
 
-<script src="app.js" defer></script>
+<script src="track.js?v=20261223b" defer></script>
+<script src="app.js?v=20261223b" defer></script>
 </body>
 </html>

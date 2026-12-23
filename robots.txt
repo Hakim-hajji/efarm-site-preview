@@ -1,4 +1,2 @@
 User-agent: *
-Allow: /
-
-Sitemap: https://efarm-site.vercel.app/sitemap.xml
+Disallow: /

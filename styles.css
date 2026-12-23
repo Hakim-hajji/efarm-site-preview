@@ -747,6 +747,30 @@ ul{margin:0;padding:0;list-style:none}
 .land__shot--solo figcaption{margin-top:.5rem;font-size:.85rem;color:var(--muted)}
 
 /* nav toggle: svg icon, no flex-stretch dependency */
-.nav__toggle{display:inline-flex;align-items:center;justify-content:center;padding:0;width:42px;height:38px}
+.nav__toggle{align-items:center;justify-content:center;padding:0;width:42px;height:38px}
 .nav__icon{display:block;width:18px;height:14px;color:var(--green-900);pointer-events:none}
 .nav__toggle[aria-expanded="true"] .nav__icon{color:var(--green-900)}
+
+/* admin dashboard shortcut (secondary to the main CTA) */
+.nav__dash{display:inline-flex;align-items:center;gap:.35rem;flex:none;padding:.42rem .65rem;border:1px solid var(--line);
+  border-radius:999px;background:#fff;color:var(--ink);text-decoration:none;font-size:.84rem;font-weight:600;white-space:nowrap;
+  transition:color .18s ease,border-color .18s ease,background .18s ease}
+.nav__dash svg{display:block;width:18px;height:18px}
+.nav__dash:hover,.nav__dash:focus-visible{color:var(--green-900);border-color:var(--green-900);background:#f6faf7}
+@media (max-width:639px){.nav__dash{display:none}.nav__dash-menu{display:block!important}}
+.nav__dash-menu{display:none}
+
+/* keep the header on one row on wide screens */
+@media (min-width:900px){
+  .nav__toggle{display:none}
+  .nav__links{flex-wrap:nowrap;gap:0}
+  .nav__links a{padding:.45rem .52rem;font-size:.9rem}
+  .btn--sm{white-space:nowrap}
+}
+@media (min-width:900px) and (max-width:1180px){
+  .brand__name{display:none}
+  .nav__links a{padding:.45rem .34rem;font-size:.84rem}
+  .nav__dash{padding:.4rem .55rem;font-size:.8rem}
+  .btn--sm{padding:.6rem .9rem;font-size:.9rem}
+  .nav__inner{gap:.6rem}
+}
